@@ -1,0 +1,2066 @@
+[
+{
+"id": "tomato",
+"ar": "طماطم",
+"en": "Tomato",
+"sci": "Solanum lycopersicum",
+"cat": "vegetables",
+"kcIni": 0.6,
+"kcMid": 1.15,
+"kcEnd": 0.8,
+"stages": [
+30,
+40,
+40,
+25
+],
+"days": 135,
+"waterMm": 600,
+"climate": {
+"en": "Warm season; best 18-27 C; sensitive to frost and heat above 35 C",
+"ar": "موسم دافئ؛ الأفضل 18-27 م؛ حساس للصقيع والحرارة فوق 35 م"
+},
+"soil": {
+"en": "Well-drained loam, pH 6.0-6.8",
+"ar": "تربة طميية جيدة الصرف، حموضة 6.0-6.8"
+},
+"sun": {
+"en": "Full sun, 6+ hours",
+"ar": "شمس كاملة 6 ساعات أو أكثر"
+},
+"diseases": [
+{
+"en": "Early blight",
+"ar": "اللفحة المبكرة"
+},
+{
+"en": "Late blight",
+"ar": "اللفحة المتأخرة"
+},
+{
+"en": "Leaf mold",
+"ar": "عفن الأوراق"
+},
+{
+"en": "Septoria leaf spot",
+"ar": "تبقع السبتوريا"
+},
+{
+"en": "Yellow leaf curl virus",
+"ar": "فيروس تجعد الأوراق الأصفر"
+}
+],
+"pests": [
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+},
+{
+"en": "Spider mites",
+"ar": "العنكبوت الأحمر"
+},
+{
+"en": "Tuta absoluta (leaf miner)",
+"ar": "حفار أوراق الطماطم"
+}
+],
+"harvest": {
+"en": "Harvest when fruit is fully colored and slightly firm, about 70-90 days after transplanting",
+"ar": "القطف عند اكتمال اللون مع بعض الصلابة، حوالي 70-90 يوما بعد الشتل"
+}
+},
+{
+"id": "potato",
+"ar": "بطاطس",
+"en": "Potato",
+"sci": "Solanum tuberosum",
+"cat": "vegetables",
+"kcIni": 0.5,
+"kcMid": 1.15,
+"kcEnd": 0.75,
+"stages": [
+25,
+30,
+45,
+30
+],
+"days": 130,
+"waterMm": 500,
+"climate": {
+"en": "Cool season; tuber growth best at 15-20 C",
+"ar": "موسم بارد؛ نمو الدرنات الأفضل عند 15-20 م"
+},
+"soil": {
+"en": "Loose, well-drained sandy loam, pH 5.5-6.5",
+"ar": "تربة رملية طميية مفككة جيدة الصرف، حموضة 5.5-6.5"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Late blight",
+"ar": "اللفحة المتأخرة"
+},
+{
+"en": "Early blight",
+"ar": "اللفحة المبكرة"
+},
+{
+"en": "Bacterial wilt",
+"ar": "الذبول البكتيري"
+},
+{
+"en": "Black scurf",
+"ar": "التقرح الأسود"
+}
+],
+"pests": [
+{
+"en": "Potato tuber moth",
+"ar": "فراشة درنات البطاطس"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Wireworms",
+"ar": "الديدان السلكية"
+}
+],
+"harvest": {
+"en": "Harvest 90-120 days after planting when vines die back; cure skins before storage",
+"ar": "الحصاد بعد 90-120 يوما عند جفاف العروش؛ يتم تقسية القشرة قبل التخزين"
+}
+},
+{
+"id": "wheat",
+"ar": "قمح",
+"en": "Wheat",
+"sci": "Triticum aestivum",
+"cat": "grains",
+"kcIni": 0.3,
+"kcMid": 1.15,
+"kcEnd": 0.25,
+"stages": [
+20,
+30,
+50,
+30
+],
+"days": 130,
+"waterMm": 450,
+"climate": {
+"en": "Cool-season cereal; sow in autumn/winter in Egypt (Nov-Dec)",
+"ar": "محصول شتوي؛ يزرع في مصر في نوفمبر وديسمبر"
+},
+"soil": {
+"en": "Clay loam to loam, pH 6.0-7.5",
+"ar": "طينية طميية إلى طميية، حموضة 6.0-7.5"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Rusts (yellow, brown, stem)",
+"ar": "الأصداء (الصفراء والبنية والساق)"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+},
+{
+"en": "Septoria leaf blotch",
+"ar": "تبقع السبتوريا"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Armyworm",
+"ar": "دودة ورق"
+},
+{
+"en": "Pink stem borer",
+"ar": "ثاقبة الساق الوردية"
+}
+],
+"harvest": {
+"en": "Harvest when grain is hard and plants golden, about 140-170 days from sowing",
+"ar": "الحصاد عند صلابة الحبوب واصفرار النبات، حوالي 140-170 يوما من الزراعة"
+}
+},
+{
+"id": "maize",
+"ar": "ذرة شامية",
+"en": "Maize (corn)",
+"sci": "Zea mays",
+"cat": "grains",
+"kcIni": 0.3,
+"kcMid": 1.2,
+"kcEnd": 0.6,
+"stages": [
+25,
+40,
+40,
+30
+],
+"days": 135,
+"waterMm": 550,
+"climate": {
+"en": "Warm season; 20-30 C; needs frost-free period",
+"ar": "موسم دافئ؛ 20-30 م؛ يحتاج فترة بلا صقيع"
+},
+"soil": {
+"en": "Deep, well-drained loam, pH 5.8-7.0",
+"ar": "تربة عميقة جيدة الصرف، حموضة 5.8-7.0"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Common rust",
+"ar": "الصدأ الشائع"
+},
+{
+"en": "Northern leaf blight",
+"ar": "لفحة الأوراق الشمالية"
+},
+{
+"en": "Gray leaf spot",
+"ar": "تبقع الأوراق الرمادي"
+}
+],
+"pests": [
+{
+"en": "Fall armyworm",
+"ar": "دودة الحشد الخريفية"
+},
+{
+"en": "Corn borer",
+"ar": "ثاقبة الذرة"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Green ears about 75-90 days; dry grain 120-140 days after sowing",
+"ar": "الكيزان الخضراء بعد 75-90 يوما؛ الحبوب الجافة بعد 120-140 يوما"
+}
+},
+{
+"id": "rice",
+"ar": "أرز",
+"en": "Rice",
+"sci": "Oryza sativa",
+"cat": "grains",
+"kcIni": 1.05,
+"kcMid": 1.2,
+"kcEnd": 0.9,
+"stages": [
+30,
+30,
+60,
+30
+],
+"days": 150,
+"waterMm": 1100,
+"climate": {
+"en": "Warm season; needs standing water; 20-35 C",
+"ar": "موسم دافئ؛ يحتاج غمر بالماء؛ 20-35 م"
+},
+"soil": {
+"en": "Heavy clay or clay loam that holds water",
+"ar": "تربة طينية ثقيلة تحتفظ بالماء"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Blast",
+"ar": "اللفحة"
+},
+{
+"en": "Brown spot",
+"ar": "التبقع البني"
+},
+{
+"en": "Sheath blight",
+"ar": "لفحة الغمد"
+}
+],
+"pests": [
+{
+"en": "Rice stem borer",
+"ar": "ثاقبة ساق الأرز"
+},
+{
+"en": "Rice water weevil",
+"ar": "سوسة الأرز المائية"
+}
+],
+"harvest": {
+"en": "Harvest when 80-85% of grains are straw-colored, about 120-150 days",
+"ar": "الحصاد عندما تصبح 80-85% من الحبوب بلون القش، حوالي 120-150 يوما"
+}
+},
+{
+"id": "cotton",
+"ar": "قطن",
+"en": "Cotton",
+"sci": "Gossypium barbadense",
+"cat": "field",
+"kcIni": 0.35,
+"kcMid": 1.15,
+"kcEnd": 0.7,
+"stages": [
+30,
+50,
+60,
+55
+],
+"days": 195,
+"waterMm": 700,
+"climate": {
+"en": "Warm season; 21-32 C; long frost-free season",
+"ar": "موسم دافئ؛ 21-32 م؛ موسم طويل بلا صقيع"
+},
+"soil": {
+"en": "Deep loam or clay loam, pH 6.0-7.5",
+"ar": "تربة طميية أو طينية عميقة، حموضة 6.0-7.5"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Fusarium wilt",
+"ar": "ذبول الفيوزاريوم"
+},
+{
+"en": "Damping-off",
+"ar": "موت البادرات"
+},
+{
+"en": "Leaf spots",
+"ar": "تبقعات الأوراق"
+}
+],
+"pests": [
+{
+"en": "Cotton leafworm",
+"ar": "دودة ورق القطن"
+},
+{
+"en": "Bollworms",
+"ar": "ديدان اللوز"
+},
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Pick when bolls open fully, about 150-180 days after sowing, in several passes",
+"ar": "الجني عند تفتح اللوز، حوالي 150-180 يوما من الزراعة، على عدة جنيات"
+}
+},
+{
+"id": "onion",
+"ar": "بصل",
+"en": "Onion (dry)",
+"sci": "Allium cepa",
+"cat": "vegetables",
+"kcIni": 0.7,
+"kcMid": 1.05,
+"kcEnd": 0.75,
+"stages": [
+15,
+25,
+70,
+40
+],
+"days": 150,
+"waterMm": 450,
+"climate": {
+"en": "Cool for leaf growth, warm and dry for bulbing",
+"ar": "بارد لنمو الأوراق، ودافئ وجاف لتكوين الأبصال"
+},
+"soil": {
+"en": "Fertile, well-drained loam, pH 6.0-7.0",
+"ar": "طميية خصبة جيدة الصرف، حموضة 6.0-7.0"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Downy mildew",
+"ar": "البياض الزغبي"
+},
+{
+"en": "Purple blotch",
+"ar": "التبقع الأرجواني"
+},
+{
+"en": "White rot",
+"ar": "العفن الأبيض"
+}
+],
+"pests": [
+{
+"en": "Onion thrips",
+"ar": "تربس البصل"
+},
+{
+"en": "Onion fly",
+"ar": "ذبابة البصل"
+}
+],
+"harvest": {
+"en": "Harvest when 50-70% of tops fall over; cure in shade before storage",
+"ar": "الحصاد عند سقوط 50-70% من العروش؛ تجفف في الظل قبل التخزين"
+}
+},
+{
+"id": "garlic",
+"ar": "ثوم",
+"en": "Garlic",
+"sci": "Allium sativum",
+"cat": "vegetables",
+"kcIni": 0.7,
+"kcMid": 1.0,
+"kcEnd": 0.7,
+"stages": [
+20,
+30,
+60,
+40
+],
+"days": 150,
+"waterMm": 400,
+"climate": {
+"en": "Cool season; sow in autumn",
+"ar": "موسم بارد؛ يزرع في الخريف"
+},
+"soil": {
+"en": "Loose, well-drained loam",
+"ar": "تربة مفككة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "White rot",
+"ar": "العفن الأبيض"
+},
+{
+"en": "Rust",
+"ar": "الصدأ"
+},
+{
+"en": "Downy mildew",
+"ar": "البياض الزغبي"
+}
+],
+"pests": [
+{
+"en": "Thrips",
+"ar": "التربس"
+},
+{
+"en": "Bulb mites",
+"ar": "حلم الأبصال"
+}
+],
+"harvest": {
+"en": "Harvest when lower leaves yellow, about 150-180 days",
+"ar": "الحصاد عند اصفرار الأوراق السفلية، حوالي 150-180 يوما"
+}
+},
+{
+"id": "cucumber",
+"ar": "خيار",
+"en": "Cucumber",
+"sci": "Cucumis sativus",
+"cat": "vegetables",
+"kcIni": 0.6,
+"kcMid": 1.0,
+"kcEnd": 0.75,
+"stages": [
+20,
+30,
+40,
+15
+],
+"days": 105,
+"waterMm": 450,
+"climate": {
+"en": "Warm season; 20-30 C; frost sensitive",
+"ar": "موسم دافئ؛ 20-30 م؛ حساس للصقيع"
+},
+"soil": {
+"en": "Light, fertile, well-drained soil, pH 6.0-7.0",
+"ar": "تربة خفيفة خصبة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+},
+{
+"en": "Downy mildew",
+"ar": "البياض الزغبي"
+},
+{
+"en": "Damping-off",
+"ar": "موت البادرات"
+}
+],
+"pests": [
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+},
+{
+"en": "Spider mites",
+"ar": "العنكبوت الأحمر"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest every 1-3 days when fruit is young and firm, from 50-70 days",
+"ar": "القطف كل 1-3 أيام والثمار صغيرة وصلبة، بعد 50-70 يوما"
+}
+},
+{
+"id": "pepper",
+"ar": "فلفل",
+"en": "Bell pepper",
+"sci": "Capsicum annuum",
+"cat": "vegetables",
+"kcIni": 0.6,
+"kcMid": 1.05,
+"kcEnd": 0.9,
+"stages": [
+25,
+35,
+40,
+20
+],
+"days": 120,
+"waterMm": 600,
+"climate": {
+"en": "Warm season; 20-30 C",
+"ar": "موسم دافئ؛ 20-30 م"
+},
+"soil": {
+"en": "Well-drained loam, pH 6.0-6.8",
+"ar": "طميية جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Bacterial spot",
+"ar": "التبقع البكتيري"
+},
+{
+"en": "Phytophthora blight",
+"ar": "لفحة الفيتوفثورا"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Thrips",
+"ar": "التربس"
+},
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+}
+],
+"harvest": {
+"en": "Harvest green or colored fruit 65-90 days after transplanting",
+"ar": "القطف أخضر أو ملون بعد 65-90 يوما من الشتل"
+}
+},
+{
+"id": "eggplant",
+"ar": "باذنجان",
+"en": "Eggplant",
+"sci": "Solanum melongena",
+"cat": "vegetables",
+"kcIni": 0.6,
+"kcMid": 1.05,
+"kcEnd": 0.9,
+"stages": [
+30,
+40,
+40,
+20
+],
+"days": 130,
+"waterMm": 600,
+"climate": {
+"en": "Warm season; 22-30 C",
+"ar": "موسم دافئ؛ 22-30 م"
+},
+"soil": {
+"en": "Fertile well-drained loam",
+"ar": "طميية خصبة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Verticillium wilt",
+"ar": "ذبول الفرتسيليوم"
+},
+{
+"en": "Phomopsis blight",
+"ar": "لفحة الفوموبسيس"
+}
+],
+"pests": [
+{
+"en": "Spider mites",
+"ar": "العنكبوت الأحمر"
+},
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest while skin is glossy, about 70-85 days from transplanting",
+"ar": "القطف والقشرة لامعة، حوالي 70-85 يوما من الشتل"
+}
+},
+{
+"id": "squash",
+"ar": "كوسة",
+"en": "Squash (zucchini)",
+"sci": "Cucurbita pepo",
+"cat": "vegetables",
+"kcIni": 0.5,
+"kcMid": 0.95,
+"kcEnd": 0.75,
+"stages": [
+20,
+30,
+25,
+15
+],
+"days": 90,
+"waterMm": 400,
+"climate": {
+"en": "Warm season; 18-30 C",
+"ar": "موسم دافئ؛ 18-30 م"
+},
+"soil": {
+"en": "Fertile well-drained loam",
+"ar": "طميية خصبة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+},
+{
+"en": "Viruses (e.g. mosaic)",
+"ar": "الفيروسات (مثل الموزايك)"
+}
+],
+"pests": [
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest small fruit every 2-3 days, from 45-60 days",
+"ar": "القطف والثمار صغيرة كل 2-3 أيام، بعد 45-60 يوما"
+}
+},
+{
+"id": "watermelon",
+"ar": "بطيخ",
+"en": "Watermelon",
+"sci": "Citrullus lanatus",
+"cat": "fruits",
+"kcIni": 0.4,
+"kcMid": 1.0,
+"kcEnd": 0.75,
+"stages": [
+20,
+30,
+30,
+30
+],
+"days": 110,
+"waterMm": 500,
+"climate": {
+"en": "Hot, sunny season; 22-35 C",
+"ar": "موسم حار مشمس؛ 22-35 م"
+},
+"soil": {
+"en": "Sandy loam, pH 6.0-7.0",
+"ar": "رملية طميية"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Fusarium wilt",
+"ar": "ذبول الفيوزاريوم"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Melon fly",
+"ar": "ذبابة الفاكهة"
+},
+{
+"en": "Spider mites",
+"ar": "العنكبوت الأحمر"
+}
+],
+"harvest": {
+"en": "Harvest 80-100 days after sowing when the tendril near the fruit dries",
+"ar": "الحصاد بعد 80-100 يوما عند جفاف المحلاق قرب الثمرة"
+}
+},
+{
+"id": "strawberry",
+"ar": "فراولة",
+"en": "Strawberry",
+"sci": "Fragaria x ananassa",
+"cat": "fruits",
+"kcIni": 0.4,
+"kcMid": 0.85,
+"kcEnd": 0.75,
+"stages": [
+20,
+30,
+25,
+10
+],
+"days": 85,
+"waterMm": 500,
+"climate": {
+"en": "Cool season; 15-25 C",
+"ar": "موسم بارد؛ 15-25 م"
+},
+"soil": {
+"en": "Well-drained sandy loam, pH 5.5-6.5",
+"ar": "رملية طميية جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Gray mold (Botrytis)",
+"ar": "العفن الرمادي"
+},
+{
+"en": "Leaf scorch",
+"ar": "لفحة الأوراق"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+}
+],
+"pests": [
+{
+"en": "Spider mites",
+"ar": "العنكبوت الأحمر"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest when fully red, from about 90-120 days after planting runners",
+"ar": "القطف عند احمرار الثمرة، بعد حوالي 90-120 يوما من زراعة الشتلات"
+}
+},
+{
+"id": "grape",
+"ar": "عنب",
+"en": "Grape",
+"sci": "Vitis vinifera",
+"cat": "fruits",
+"kcIni": 0.3,
+"kcMid": 0.7,
+"kcEnd": 0.45,
+"stages": [
+20,
+40,
+120,
+60
+],
+"days": 240,
+"waterMm": 600,
+"climate": {
+"en": "Warm dry summers; cold winter rest",
+"ar": "صيف دافئ جاف وشتاء بارد للراحة"
+},
+"soil": {
+"en": "Well-drained, moderately fertile soil, pH 5.5-7.0",
+"ar": "تربة جيدة الصرف متوسطة الخصوبة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+},
+{
+"en": "Downy mildew",
+"ar": "البياض الزغبي"
+},
+{
+"en": "Black rot",
+"ar": "العفن الأسود"
+}
+],
+"pests": [
+{
+"en": "Mealybugs",
+"ar": "البق الدقيقي"
+},
+{
+"en": "Thrips",
+"ar": "التربس"
+}
+],
+"harvest": {
+"en": "Harvest when berries reach target sugar and color",
+"ar": "الحصاد عند وصول الحبات للحلاوة واللون المطلوبين"
+}
+},
+{
+"id": "citrus",
+"ar": "موالح (برتقال)",
+"en": "Citrus (orange)",
+"sci": "Citrus sinensis",
+"cat": "fruits",
+"kcIni": 0.7,
+"kcMid": 0.65,
+"kcEnd": 0.7,
+"stages": [
+60,
+90,
+120,
+95
+],
+"days": 365,
+"waterMm": 900,
+"climate": {
+"en": "Subtropical; frost sensitive",
+"ar": "شبه استوائي؛ حساس للصقيع"
+},
+"soil": {
+"en": "Deep, well-drained loam, pH 6.0-7.5",
+"ar": "تربة عميقة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Citrus canker",
+"ar": "تقرح الموالح"
+},
+{
+"en": "Greening (HLB)",
+"ar": "اخضرار الموالح"
+},
+{
+"en": "Gummosis",
+"ar": "الصمغ"
+}
+],
+"pests": [
+{
+"en": "Citrus leafminer",
+"ar": "صانعة أنفاق الموالح"
+},
+{
+"en": "Scale insects",
+"ar": "الحشرات القشرية"
+},
+{
+"en": "Mediterranean fruit fly",
+"ar": "ذبابة فاكهة البحر المتوسط"
+}
+],
+"harvest": {
+"en": "Harvest when fruit reaches color and sugar-acid balance, usually in winter",
+"ar": "الحصاد عند اللون والتوازن بين الحلاوة والحموضة، غالبا في الشتاء"
+}
+},
+{
+"id": "olive",
+"ar": "زيتون",
+"en": "Olive",
+"sci": "Olea europaea",
+"cat": "fruits",
+"kcIni": 0.65,
+"kcMid": 0.7,
+"kcEnd": 0.7,
+"stages": [
+30,
+90,
+120,
+60
+],
+"days": 300,
+"waterMm": 600,
+"climate": {
+"en": "Mediterranean; tolerates drought, sensitive to hard frost",
+"ar": "متوسطي؛ يتحمل الجفاف ويتأثر بالصقيع الشديد"
+},
+"soil": {
+"en": "Well-drained, tolerates poor soils",
+"ar": "جيد الصرف ويتحمل الأراضي الفقيرة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Peacock spot",
+"ar": "عين الطاووس"
+},
+{
+"en": "Verticillium wilt",
+"ar": "ذبول الفرتسيليوم"
+}
+],
+"pests": [
+{
+"en": "Olive fruit fly",
+"ar": "ذبابة ثمار الزيتون"
+},
+{
+"en": "Olive psyllid",
+"ar": "بسيلا الزيتون"
+}
+],
+"harvest": {
+"en": "Harvest in autumn, green for table olives or when ripe for oil",
+"ar": "الحصاد في الخريف، أخضر للمائدة أو ناضج للزيت"
+}
+},
+{
+"id": "date_palm",
+"ar": "نخيل البلح",
+"en": "Date palm",
+"sci": "Phoenix dactylifera",
+"cat": "fruits",
+"kcIni": 0.9,
+"kcMid": 0.95,
+"kcEnd": 0.95,
+"stages": [
+60,
+90,
+120,
+95
+],
+"days": 365,
+"waterMm": 1800,
+"climate": {
+"en": "Hot dry climate; tolerates salinity",
+"ar": "مناخ حار جاف؛ يتحمل الملوحة"
+},
+"soil": {
+"en": "Sandy to loamy, tolerates salty soil",
+"ar": "رملية إلى طميية؛ يتحمل الملوحة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Bayoud (Fusarium)",
+"ar": "البيوض"
+},
+{
+"en": "Black scorch",
+"ar": "اللفحة السوداء"
+}
+],
+"pests": [
+{
+"en": "Red palm weevil",
+"ar": "سوسة النخيل الحمراء"
+},
+{
+"en": "Dust mites",
+"ar": "حلم الغبار"
+}
+],
+"harvest": {
+"en": "Harvest at khalal, rutab or tamr stage depending on variety",
+"ar": "الحصاد في طور الخلال أو الرطب أو التمر حسب الصنف"
+}
+},
+{
+"id": "mango",
+"ar": "مانجو",
+"en": "Mango",
+"sci": "Mangifera indica",
+"cat": "fruits",
+"kcIni": 0.85,
+"kcMid": 0.85,
+"kcEnd": 0.8,
+"stages": [
+60,
+90,
+120,
+95
+],
+"days": 365,
+"waterMm": 1000,
+"climate": {
+"en": "Tropical to subtropical; frost sensitive",
+"ar": "استوائي إلى شبه استوائي؛ حساس للصقيع"
+},
+"soil": {
+"en": "Deep well-drained soil, pH 5.5-7.5",
+"ar": "تربة عميقة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+},
+{
+"en": "Anthracnose",
+"ar": "الأنثراكنوز"
+},
+{
+"en": "Malformation",
+"ar": "التشوه الزهري"
+}
+],
+"pests": [
+{
+"en": "Fruit flies",
+"ar": "ذبابة الفاكهة"
+},
+{
+"en": "Mealybugs",
+"ar": "البق الدقيقي"
+}
+],
+"harvest": {
+"en": "Harvest when shoulders fill out, 100-150 days after flowering depending on variety",
+"ar": "الحصاد عند امتلاء الأكتاف، 100-150 يوما بعد الإزهار حسب الصنف"
+}
+},
+{
+"id": "apple",
+"ar": "تفاح",
+"en": "Apple",
+"sci": "Malus domestica",
+"cat": "fruits",
+"kcIni": 0.5,
+"kcMid": 0.95,
+"kcEnd": 0.7,
+"stages": [
+20,
+70,
+120,
+60
+],
+"days": 270,
+"waterMm": 700,
+"climate": {
+"en": "Needs winter chilling hours; temperate",
+"ar": "يحتاج ساعات برودة شتوية؛ معتدل"
+},
+"soil": {
+"en": "Well-drained loam, pH 6.0-7.0",
+"ar": "طميية جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Apple scab",
+"ar": "جرب التفاح"
+},
+{
+"en": "Fire blight",
+"ar": "اللفحة النارية"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+}
+],
+"pests": [
+{
+"en": "Codling moth",
+"ar": "دودة ثمار التفاح"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest when seeds darken and fruit separates easily",
+"ar": "الحصاد عند اسمرار البذور وسهولة انفصال الثمرة"
+}
+},
+{
+"id": "faba_bean",
+"ar": "فول بلدي",
+"en": "Faba bean",
+"sci": "Vicia faba",
+"cat": "legumes",
+"kcIni": 0.5,
+"kcMid": 1.15,
+"kcEnd": 0.3,
+"stages": [
+15,
+25,
+35,
+15
+],
+"days": 90,
+"waterMm": 400,
+"climate": {
+"en": "Cool season; 15-22 C; sow Oct-Nov in Egypt",
+"ar": "موسم بارد؛ 15-22 م؛ يزرع أكتوبر ونوفمبر"
+},
+"soil": {
+"en": "Clay loam, pH 6.5-7.5",
+"ar": "طينية طميية"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Chocolate spot",
+"ar": "التبقع الشيكولاتي"
+},
+{
+"en": "Rust",
+"ar": "الصدأ"
+},
+{
+"en": "Broomrape (parasitic weed)",
+"ar": "الهالوك"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Leafminers",
+"ar": "صانعات الأنفاق"
+}
+],
+"harvest": {
+"en": "Green pods 100-120 days; dry seed 150-180 days",
+"ar": "القرون الخضراء 100-120 يوما؛ البذور الجافة 150-180 يوما"
+}
+},
+{
+"id": "lentil",
+"ar": "عدس",
+"en": "Lentil",
+"sci": "Lens culinaris",
+"cat": "legumes",
+"kcIni": 0.4,
+"kcMid": 1.1,
+"kcEnd": 0.3,
+"stages": [
+20,
+30,
+60,
+40
+],
+"days": 150,
+"waterMm": 300,
+"climate": {
+"en": "Cool dry season",
+"ar": "موسم بارد جاف"
+},
+"soil": {
+"en": "Light to medium, well-drained soil",
+"ar": "تربة خفيفة إلى متوسطة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Ascochyta blight",
+"ar": "لفحة الأسكوكيتا"
+},
+{
+"en": "Rust",
+"ar": "الصدأ"
+},
+{
+"en": "Wilt",
+"ar": "الذبول"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest when lower pods turn brown, about 110-130 days",
+"ar": "الحصاد عند اسمرار القرون السفلية، حوالي 110-130 يوما"
+}
+},
+{
+"id": "peanut",
+"ar": "فول سوداني",
+"en": "Peanut",
+"sci": "Arachis hypogaea",
+"cat": "legumes",
+"kcIni": 0.4,
+"kcMid": 1.15,
+"kcEnd": 0.6,
+"stages": [
+25,
+35,
+45,
+25
+],
+"days": 130,
+"waterMm": 550,
+"climate": {
+"en": "Warm season; 22-30 C",
+"ar": "موسم دافئ؛ 22-30 م"
+},
+"soil": {
+"en": "Light sandy loam, pH 5.8-7.0",
+"ar": "رملية طميية خفيفة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Leaf spots",
+"ar": "تبقعات الأوراق"
+},
+{
+"en": "Aspergillus (aflatoxin risk) in storage",
+"ar": "الأسبرجلس (خطر الأفلاتوكسين) أثناء التخزين"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Termites",
+"ar": "النمل الأبيض"
+}
+],
+"harvest": {
+"en": "Harvest when leaves yellow, 110-140 days; dry pods well",
+"ar": "الحصاد عند اصفرار الأوراق بعد 110-140 يوما؛ يجفف جيدا"
+}
+},
+{
+"id": "sugar_beet",
+"ar": "بنجر السكر",
+"en": "Sugar beet",
+"sci": "Beta vulgaris",
+"cat": "field",
+"kcIni": 0.35,
+"kcMid": 1.2,
+"kcEnd": 0.7,
+"stages": [
+30,
+45,
+90,
+15
+],
+"days": 180,
+"waterMm": 650,
+"climate": {
+"en": "Cool to moderate; sow autumn in Egypt",
+"ar": "معتدل إلى بارد؛ يزرع خريفا في مصر"
+},
+"soil": {
+"en": "Deep loam, tolerates some salinity",
+"ar": "طميية عميقة؛ يتحمل بعض الملوحة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Cercospora leaf spot",
+"ar": "تبقع السركوسبورا"
+},
+{
+"en": "Root rot",
+"ar": "عفن الجذور"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+}
+],
+"pests": [
+{
+"en": "Beet armyworm",
+"ar": "دودة ورق البنجر"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest 180-210 days after sowing",
+"ar": "الحصاد بعد 180-210 يوما من الزراعة"
+}
+},
+{
+"id": "sugarcane",
+"ar": "قصب السكر",
+"en": "Sugarcane",
+"sci": "Saccharum officinarum",
+"cat": "field",
+"kcIni": 0.4,
+"kcMid": 1.25,
+"kcEnd": 0.75,
+"stages": [
+50,
+70,
+220,
+140
+],
+"days": 480,
+"waterMm": 1500,
+"climate": {
+"en": "Warm, high-light climate",
+"ar": "مناخ دافئ وإضاءة عالية"
+},
+"soil": {
+"en": "Deep fertile loam",
+"ar": "طميية عميقة خصبة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Smut",
+"ar": "التفحم"
+},
+{
+"en": "Red rot",
+"ar": "العفن الأحمر"
+}
+],
+"pests": [
+{
+"en": "Sugarcane borers",
+"ar": "ثاقبات القصب"
+}
+],
+"harvest": {
+"en": "Harvest 10-14 months after planting",
+"ar": "الحصاد بعد 10-14 شهرا من الزراعة"
+}
+},
+{
+"id": "sunflower",
+"ar": "عباد الشمس",
+"en": "Sunflower",
+"sci": "Helianthus annuus",
+"cat": "field",
+"kcIni": 0.35,
+"kcMid": 1.0,
+"kcEnd": 0.35,
+"stages": [
+25,
+35,
+45,
+25
+],
+"days": 130,
+"waterMm": 500,
+"climate": {
+"en": "Warm season; tolerates heat",
+"ar": "موسم دافئ؛ يتحمل الحرارة"
+},
+"soil": {
+"en": "Deep well-drained soil",
+"ar": "تربة عميقة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Downy mildew",
+"ar": "البياض الزغبي"
+},
+{
+"en": "Head rot",
+"ar": "عفن القرص"
+}
+],
+"pests": [
+{
+"en": "Birds",
+"ar": "الطيور"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest when the back of the head turns yellow-brown",
+"ar": "الحصاد عند اصفرار واسمرار ظهر القرص"
+}
+},
+{
+"id": "carrot",
+"ar": "جزر",
+"en": "Carrot",
+"sci": "Daucus carota",
+"cat": "vegetables",
+"kcIni": 0.7,
+"kcMid": 1.05,
+"kcEnd": 0.95,
+"stages": [
+20,
+30,
+50,
+20
+],
+"days": 120,
+"waterMm": 450,
+"climate": {
+"en": "Cool season; 15-20 C",
+"ar": "موسم بارد؛ 15-20 م"
+},
+"soil": {
+"en": "Deep loose sandy loam, free of stones",
+"ar": "رملية طميية عميقة مفككة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Alternaria leaf blight",
+"ar": "لفحة الألترناريا"
+},
+{
+"en": "Cavity spot",
+"ar": "التبقع التجويفي"
+}
+],
+"pests": [
+{
+"en": "Carrot fly",
+"ar": "ذبابة الجزر"
+},
+{
+"en": "Nematodes",
+"ar": "النيماتودا"
+}
+],
+"harvest": {
+"en": "Harvest 70-120 days after sowing",
+"ar": "الحصاد بعد 70-120 يوما من الزراعة"
+}
+},
+{
+"id": "lettuce",
+"ar": "خس",
+"en": "Lettuce",
+"sci": "Lactuca sativa",
+"cat": "vegetables",
+"kcIni": 0.7,
+"kcMid": 1.0,
+"kcEnd": 0.95,
+"stages": [
+20,
+30,
+15,
+10
+],
+"days": 75,
+"waterMm": 300,
+"climate": {
+"en": "Cool season; 12-20 C, bolts in heat",
+"ar": "موسم بارد؛ 12-20 م؛ يتزهر في الحر"
+},
+"soil": {
+"en": "Fertile loam, moist but well-drained",
+"ar": "طميية خصبة رطبة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun to light shade",
+"ar": "شمس إلى ظل خفيف"
+},
+"diseases": [
+{
+"en": "Downy mildew",
+"ar": "البياض الزغبي"
+},
+{
+"en": "Gray mold",
+"ar": "العفن الرمادي"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Slugs",
+"ar": "القواقع"
+}
+],
+"harvest": {
+"en": "Harvest 45-65 days after sowing",
+"ar": "الحصاد بعد 45-65 يوما من الزراعة"
+}
+},
+{
+"id": "cabbage",
+"ar": "كرنب",
+"en": "Cabbage",
+"sci": "Brassica oleracea",
+"cat": "vegetables",
+"kcIni": 0.7,
+"kcMid": 1.05,
+"kcEnd": 0.95,
+"stages": [
+40,
+60,
+50,
+15
+],
+"days": 165,
+"waterMm": 450,
+"climate": {
+"en": "Cool season; 15-20 C",
+"ar": "موسم بارد؛ 15-20 م"
+},
+"soil": {
+"en": "Fertile loam, pH 6.0-7.0",
+"ar": "طميية خصبة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Black rot",
+"ar": "العفن الأسود"
+},
+{
+"en": "Clubroot",
+"ar": "تورم الجذور"
+}
+],
+"pests": [
+{
+"en": "Cabbage worms",
+"ar": "ديدان الكرنب"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Harvest when heads are firm, 70-120 days",
+"ar": "الحصاد عند تماسك الرؤوس بعد 70-120 يوما"
+}
+},
+{
+"id": "okra",
+"ar": "بامية",
+"en": "Okra",
+"sci": "Abelmoschus esculentus",
+"cat": "vegetables",
+"kcIni": 0.5,
+"kcMid": 1.0,
+"kcEnd": 0.9,
+"stages": [
+20,
+30,
+30,
+20
+],
+"days": 100,
+"waterMm": 500,
+"climate": {
+"en": "Hot season; 24-35 C",
+"ar": "موسم حار؛ 24-35 م"
+},
+"soil": {
+"en": "Well-drained loam",
+"ar": "طميية جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+},
+{
+"en": "Yellow vein mosaic",
+"ar": "موزايك العروق الصفراء"
+}
+],
+"pests": [
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+},
+{
+"en": "Jassids",
+"ar": "الجاسيد"
+}
+],
+"harvest": {
+"en": "Pick pods every 1-2 days while young, from 50-60 days",
+"ar": "قطف القرون كل 1-2 يوم وهي صغيرة بعد 50-60 يوما"
+}
+},
+{
+"id": "molokhia",
+"ar": "ملوخية",
+"en": "Jute mallow (molokhia)",
+"sci": "Corchorus olitorius",
+"cat": "vegetables",
+"kcIni": 0.6,
+"kcMid": 1.0,
+"kcEnd": 0.9,
+"stages": [
+15,
+25,
+30,
+20
+],
+"days": 90,
+"waterMm": 350,
+"climate": {
+"en": "Hot season; 25-35 C",
+"ar": "موسم حار؛ 25-35 م"
+},
+"soil": {
+"en": "Fertile loam, moist",
+"ar": "طميية خصبة رطبة"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Root rot",
+"ar": "عفن الجذور"
+},
+{
+"en": "Leaf spots",
+"ar": "تبقعات الأوراق"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Caterpillars",
+"ar": "اليرقات"
+}
+],
+"harvest": {
+"en": "First cut 40-50 days; repeated cuts afterwards",
+"ar": "أول جزة بعد 40-50 يوما ثم جزات متتالية"
+}
+},
+{
+"id": "mint",
+"ar": "نعناع",
+"en": "Mint",
+"sci": "Mentha spicata",
+"cat": "herbs",
+"kcIni": 0.6,
+"kcMid": 1.15,
+"kcEnd": 1.1,
+"stages": [
+10,
+20,
+25,
+5
+],
+"days": 60,
+"waterMm": 500,
+"climate": {
+"en": "Mild; 15-25 C; prefers moist soil",
+"ar": "معتدل؛ 15-25 م؛ يفضل تربة رطبة"
+},
+"soil": {
+"en": "Moist, fertile soil",
+"ar": "تربة رطبة خصبة"
+},
+"sun": {
+"en": "Sun to partial shade",
+"ar": "شمس إلى ظل جزئي"
+},
+"diseases": [
+{
+"en": "Rust",
+"ar": "الصدأ"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Spider mites",
+"ar": "العنكبوت الأحمر"
+}
+],
+"harvest": {
+"en": "Cut stems regularly before flowering",
+"ar": "قص السيقان بانتظام قبل الإزهار"
+}
+},
+{
+"id": "basil",
+"ar": "ريحان",
+"en": "Basil",
+"sci": "Ocimum basilicum",
+"cat": "herbs",
+"kcIni": 0.5,
+"kcMid": 1.1,
+"kcEnd": 0.8,
+"stages": [
+10,
+15,
+25,
+5
+],
+"days": 55,
+"waterMm": 350,
+"climate": {
+"en": "Warm; frost sensitive",
+"ar": "دافئ؛ حساس للصقيع"
+},
+"soil": {
+"en": "Light, well-drained fertile soil",
+"ar": "تربة خفيفة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Downy mildew",
+"ar": "البياض الزغبي"
+},
+{
+"en": "Fusarium wilt",
+"ar": "ذبول الفيوزاريوم"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Whitefly",
+"ar": "الذبابة البيضاء"
+}
+],
+"harvest": {
+"en": "Pinch tops often; harvest before flowering",
+"ar": "قص القمم باستمرار؛ الحصاد قبل الإزهار"
+}
+},
+{
+"id": "rose",
+"ar": "ورد",
+"en": "Rose (ornamental)",
+"sci": "Rosa spp.",
+"cat": "ornamental",
+"kcIni": 0.5,
+"kcMid": 0.95,
+"kcEnd": 0.8,
+"stages": [
+20,
+40,
+60,
+30
+],
+"days": 150,
+"waterMm": 700,
+"climate": {
+"en": "Temperate; good light and air flow",
+"ar": "معتدل؛ ضوء جيد وتهوية"
+},
+"soil": {
+"en": "Rich well-drained loam, pH 6.0-6.5",
+"ar": "طميية غنية جيدة الصرف"
+},
+"sun": {
+"en": "6+ hours of sun",
+"ar": "6 ساعات شمس أو أكثر"
+},
+"diseases": [
+{
+"en": "Black spot",
+"ar": "التبقع الأسود"
+},
+{
+"en": "Powdery mildew",
+"ar": "البياض الدقيقي"
+}
+],
+"pests": [
+{
+"en": "Aphids",
+"ar": "المن"
+},
+{
+"en": "Spider mites",
+"ar": "العنكبوت الأحمر"
+}
+],
+"harvest": {
+"en": "Cut flowers when buds begin to open",
+"ar": "القطف عند بداية تفتح البراعم"
+}
+},
+{
+"id": "alfalfa",
+"ar": "برسيم حجازي",
+"en": "Alfalfa",
+"sci": "Medicago sativa",
+"cat": "field",
+"kcIni": 0.4,
+"kcMid": 1.2,
+"kcEnd": 1.15,
+"stages": [
+10,
+30,
+25,
+10
+],
+"days": 75,
+"waterMm": 1000,
+"climate": {
+"en": "Warm to temperate; deep-rooted perennial",
+"ar": "دافئ إلى معتدل؛ نبات معمر عميق الجذور"
+},
+"soil": {
+"en": "Deep well-drained loam, pH 6.5-7.5",
+"ar": "طميية عميقة جيدة الصرف"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Crown and root rots",
+"ar": "أعفان التاج والجذور"
+},
+{
+"en": "Leaf spots",
+"ar": "تبقعات الأوراق"
+}
+],
+"pests": [
+{
+"en": "Alfalfa weevil",
+"ar": "سوسة البرسيم"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Cut at 10% bloom, every 28-35 days",
+"ar": "الحش عند 10% إزهار كل 28-35 يوما"
+}
+},
+{
+"id": "egyptian_clover",
+"ar": "برسيم مصري",
+"en": "Egyptian clover (berseem)",
+"sci": "Trifolium alexandrinum",
+"cat": "field",
+"kcIni": 0.4,
+"kcMid": 1.15,
+"kcEnd": 0.8,
+"stages": [
+20,
+30,
+60,
+20
+],
+"days": 130,
+"waterMm": 700,
+"climate": {
+"en": "Cool season; sown in autumn in Egypt",
+"ar": "موسم بارد؛ يزرع خريفا في مصر"
+},
+"soil": {
+"en": "Clay or loam, tolerates moderate salinity",
+"ar": "طينية أو طميية"
+},
+"sun": {
+"en": "Full sun",
+"ar": "شمس كاملة"
+},
+"diseases": [
+{
+"en": "Root rot",
+"ar": "عفن الجذور"
+},
+{
+"en": "Leaf spots",
+"ar": "تبقعات الأوراق"
+}
+],
+"pests": [
+{
+"en": "Cutworms",
+"ar": "الدودة القارضة"
+},
+{
+"en": "Aphids",
+"ar": "المن"
+}
+],
+"harvest": {
+"en": "Several cuttings, first after about 60-70 days",
+"ar": "عدة حشات، الأولى بعد حوالي 60-70 يوما"
+}
+}
+]
