@@ -104,7 +104,8 @@ class ArticleScreen extends StatelessWidget {
       body: ListView(padding: Pad.page, children: [
         Text(article.body(ar), style: const TextStyle(height: 1.7, fontSize: 15)),
         const SizedBox(height: 14),
-        if (article.source.isNotEmpty) OutlinedButton.icon(onPressed: () => launchUrl(Uri.parse(article.source), mode: LaunchMode.externalApplication), icon: const Icon(Icons.open_in_new), label: Text(context.tr('المصدر', 'Source'))),
+        if (article.source.isNotEmpty) Text('${context.tr('المصدر', 'Source')}: ${article.source.replaceAll(RegExp(r'https?://\S+'), '').trim()}', style: const TextStyle(fontSize: 12)),
+        if (RegExp(r'https?://\S+').hasMatch(article.source)) OutlinedButton.icon(onPressed: () => launchUrl(Uri.parse(RegExp(r'https?://\S+').firstMatch(article.source)!.group(0)!), mode: LaunchMode.externalApplication), icon: const Icon(Icons.open_in_new), label: Text(context.tr('افتح المصدر', 'Open source'))),
         if (article.updated.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 6), child: Text('${context.tr('آخر مراجعة', 'Last reviewed')}: ${article.updated}', style: const TextStyle(fontSize: 11))),
         if (rel.isNotEmpty) Section(context.tr('مقالات ذات صلة', 'Related'), Column(children: [for (final r in rel) ListTile(title: Text(r.title(ar)), onTap: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => ArticleScreen(article: r))))])),
       ]),

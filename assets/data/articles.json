@@ -1,1 +1,420 @@
-[{"id": "et_kc", "cat": "irrigation", "title": {"en": "How plants use water: ET and Kc", "ar": "كيف تستهلك النباتات الماء: التبخر-نتح ومعامل المحصول"}, "desc": {"en": "The idea behind the irrigation planner.", "ar": "الفكرة وراء مخطط الري في التطبيق."}, "body": {"en": "Plants lose water through evapotranspiration (ET): evaporation from soil plus transpiration from leaves. Weather drives a reference value called ET0 (mm per day), which depends on temperature, humidity, wind and sunshine. A crop uses a fraction of ET0 that changes during the season. That fraction is the crop coefficient Kc. Crop water use is ETc = ET0 x Kc. Kc is low at emergence, rises as the canopy grows, stays high in mid-season, and falls near maturity. Rain that soaks in reduces what you need to apply. AgriVision uses forecast ET0 and rain from Open-Meteo and typical Kc values from FAO-56. These are estimates, not measurements of your field. Soil, salinity, variety and local practice change the real need.", "ar": "تفقد النباتات الماء بالتبخر-نتح: تبخر من التربة ونتح من الأوراق. يتحدد قيمة مرجعية اسمها ET0 (ملم/يوم) من الطقس: الحرارة والرطوبة والرياح والشمس. يستهلك المحصول جزءا من ET0 يتغير خلال الموسم، وهو معامل المحصول Kc. استهلاك المحصول = ET0 × Kc. يكون Kc منخفضا عند الإنبات ويرتفع مع نمو المجموع الخضري ويثبت في منتصف الموسم ثم ينخفض قرب النضج. المطر الذي يتسرب للتربة يقلل ما تحتاج إضافته. يستخدم التطبيق ET0 والمطر المتوقعين من Open-Meteo وقيم Kc النموذجية من FAO-56. هذه تقديرات وليست قياسات لحقلك؛ التربة والملوحة والصنف والممارسات المحلية تغير الاحتياج الفعلي."}, "source": "Allen, R.G. et al. (1998). Crop evapotranspiration, FAO Irrigation and Drainage Paper 56. https://www.fao.org/4/x0490e/x0490e00.htm", "updated": "2026-11", "related": ["soil_water", "irrigation_methods"]}, {"id": "soil_water", "cat": "soil", "title": {"en": "Soil texture and how much water it holds", "ar": "قوام التربة وكم ماء تحتفظ به"}, "desc": {"en": "Sand, loam and clay behave differently.", "ar": "الرمل والطمي والطين يتصرفون بشكل مختلف."}, "body": {"en": "Sandy soil drains fast and holds little water, so it needs small, frequent irrigations. Clay holds much more water but releases it slowly and can become waterlogged. Loam is in between. The water plants can easily take is only part of what the soil holds: roots struggle once most of it is used. A simple field check: squeeze a handful of moist soil. Sandy soil falls apart, loam holds a shape and crumbles, clay forms a sticky ribbon. In AgriVision the soil type you pick on the farm sets how much water the soil can supply between irrigations. It is a rough default, so adjust the schedule from what you see in the field.", "ar": "التربة الرملية تصرف الماء بسرعة وتحتفظ بقليل منه، فتحتاج ريات صغيرة متقاربة. الطينية تحتفظ بماء أكثر وتطلقه ببطء وقد تتشبع بالماء. الطميية بينهما. الماء السهل على النبات جزء فقط مما تحتفظ به التربة، وتجهد الجذور عند استهلاك معظمه. اختبار حقلي بسيط: اضغط حفنة تربة رطبة؛ الرملية تتفتت والطميية تحتفظ بشكلها ثم تتفتت والطينية تكون شريطا لزجا. في التطبيق يحدد نوع التربة في المزرعة كمية الماء التي تقدمها بين الريات. هذه قيمة تقريبية فعدل الجدول بحسب ما تراه في الحقل."}, "source": "FAO, Irrigation Water Management: Irrigation Scheduling (Training Manual 4). https://www.fao.org/4/t7202e/t7202e00.htm", "updated": "2026-11", "related": ["et_kc", "soil_ph"]}, {"id": "irrigation_methods", "cat": "irrigation", "title": {"en": "Drip, sprinkler and surface irrigation", "ar": "الري بالتنقيط والرش والسطحي"}, "desc": {"en": "Efficiency differs a lot between methods.", "ar": "تختلف الكفاءة كثيرا بين الطرق."}, "body": {"en": "Surface (flood or furrow) irrigation is cheap but a large share of water is lost to runoff and deep percolation; typical application efficiency is around 50-60%. Sprinklers are around 70-80% and are affected by wind and heat. Drip puts water near the roots and often reaches 85-90% when well maintained, and it keeps leaves dry, which helps against many leaf diseases. Efficiency numbers are typical ranges, not guarantees. AgriVision divides the net crop need by an efficiency for your chosen method to estimate the water to apply. Check emitters and filters regularly: clogging is the most common reason drip systems fail.", "ar": "الري السطحي (بالغمر أو الخطوط) رخيص لكن جزءا كبيرا من الماء يضيع في الجريان والتسرب العميق، وكفاءته المعتادة نحو 50-60%. الرش حوالي 70-80% ويتأثر بالرياح والحرارة. التنقيط يضع الماء قرب الجذور وتصل كفاءته غالبا إلى 85-90% مع الصيانة الجيدة، ويبقي الأوراق جافة فيقلل أمراضا كثيرة. هذه نطاقات معتادة وليست ضمانا. يقسم التطبيق الاحتياج الصافي للمحصول على كفاءة الطريقة المختارة لتقدير الماء المضاف. افحص النقاطات والفلاتر باستمرار فالانسداد أشهر سبب لفشل التنقيط."}, "source": "FAO, Irrigation Water Management: Irrigation Methods (Training Manual 5). https://www.fao.org/4/s8684e/s8684e00.htm", "updated": "2026-11", "related": ["et_kc", "water_saving"]}, {"id": "over_under", "cat": "irrigation", "title": {"en": "Signs of too much or too little water", "ar": "علامات زيادة أو نقص الماء"}, "desc": {"en": "Wilting is not always thirst.", "ar": "الذبول ليس دائما عطشا."}, "body": {"en": "Under-watering: leaves droop in the morning, edges turn dry and brown, growth slows, soil is dry deep down. Over-watering: lower leaves yellow, soil stays soggy, roots turn brown or soft, and fungus gnats or root rots appear. Both can make plants wilt, so check the soil before adding water. Push a finger or a stick 5-10 cm into the soil. If it is wet, wait. Water deeply and less often rather than a little every day, so roots grow deeper. Record your irrigation in the app so the schedule starts from what really happened.", "ar": "نقص الماء: تتدلى الأوراق صباحا وتجف الحواف وتبنى، وينخفض النمو وتجف التربة في العمق. زيادة الماء: اصفرار الأوراق السفلية وبقاء التربة غارقة وتحول الجذور للبني أو الطرية وظهور أعفان الجذور. كلاهما قد يسبب ذبولا لذلك افحص التربة قبل الري: أدخل إصبعا أو عودا 5-10 سم في التربة، فإن كانت مبتلة فانتظر. اسق بعمق وبفترات أبعد بدلا من القليل يوميا لتنمو الجذور أعمق. سجل ريك في التطبيق ليبدأ الجدول مما حدث فعلا."}, "source": "Penn State Extension, Watering vegetable gardens. https://extension.psu.edu/", "updated": "2026-11", "related": ["soil_water", "irrigation_methods"]}, {"id": "soil_ph", "cat": "soil", "title": {"en": "Soil pH, salinity and nutrients", "ar": "حموضة التربة والملوحة والعناصر"}, "desc": {"en": "Why a soil test is worth doing.", "ar": "لماذا يستحق تحليل التربة العناء."}, "body": {"en": "Soil pH controls which nutrients plants can take up. Most crops do well between pH 6.0 and 7.0. Many Egyptian soils are alkaline, which can lock up iron, zinc and manganese and cause yellowing between leaf veins. Salinity, from salty irrigation water or poor drainage, burns leaf edges and stunts growth. Leaching with extra good-quality water and improving drainage help. A lab soil and water test gives real numbers for pH, salinity (EC) and nutrients; the app cannot measure them. Take samples from several spots, mix them, and use a certified lab or your extension office.", "ar": "تتحكم حموضة التربة في العناصر التي يمكن للنبات امتصاصها. تنجح معظم المحاصيل بين pH 6.0 و7.0. كثير من الأراضي المصرية قلوية مما قد يثبت الحديد والزنك والمنجنيز ويسبب اصفرارا بين العروق. الملوحة من مياه ري مالحة أو صرف سيئ تحرق حواف الأوراق وتقزم النمو. يساعد الغسيل بماء جيد زائد وتحسين الصرف. يعطيك تحليل التربة والمياه في معمل أرقاما حقيقية للـ pH والملوحة (EC) والعناصر، ولا يستطيع التطبيق قياسها. خذ عينات من عدة مواضع واخلطها واستخدم معملا معتمدا أو مكتب الإرشاد."}, "source": "FAO Soils Portal. https://www.fao.org/soils-portal/en/", "updated": "2026-11", "related": ["npk", "soil_water"]}, {"id": "npk", "cat": "nutrition", "title": {"en": "NPK and common deficiency signs", "ar": "النيتروجين والفوسفور والبوتاسيوم وعلامات النقص"}, "desc": {"en": "What the three main nutrients do.", "ar": "دور العناصر الثلاثة الرئيسية."}, "body": {"en": "Nitrogen (N) drives leaf growth; deficiency shows as pale yellow older leaves. Phosphorus (P) supports roots, flowering and early growth; deficiency can give purplish leaves and slow growth in cool soil. Potassium (K) helps water balance and fruit quality; deficiency scorches leaf edges on older leaves. Many other problems look similar: disease, drought, salinity and high pH can all cause yellowing. Do not guess fertilizer rates from a photo. Use a soil test and the recommendation for your crop and region. Too much nitrogen gives soft growth that attracts pests and diseases.", "ar": "النيتروجين (N) يقود نمو الأوراق، ونقصه يظهر كاصفرار شاحب في الأوراق الأكبر. الفوسفور (P) يدعم الجذور والإزهار والنمو المبكر، ونقصه قد يعطي أوراقا أرجوانية ونموا بطيئا في التربة الباردة. البوتاسيوم (K) يساعد على اتزان الماء وجودة الثمار، ونقصه يحرق حواف الأوراق الأكبر. مشاكل كثيرة تشبه ذلك: الأمراض والجفاف والملوحة وارتفاع pH كلها قد تسبب الاصفرار. لا تخمن معدلات التسميد من صورة؛ استخدم تحليل التربة وتوصية محصولك ومنطقتك. زيادة النيتروجين تعطي نموا غضا يجذب الآفات والأمراض."}, "source": "FAO, Plant nutrition for food security (Fertilizer and Plant Nutrition Bulletin 16). https://www.fao.org/3/a0443e/a0443e.pdf", "updated": "2026-11", "related": ["soil_ph", "compost"]}, {"id": "compost", "cat": "organic", "title": {"en": "Making compost at home or on the farm", "ar": "عمل الكمبوست في البيت أو المزرعة"}, "desc": {"en": "Turn plant waste into soil food.", "ar": "حول مخلفات النبات إلى غذاء للتربة."}, "body": {"en": "Compost is decomposed plant waste that improves soil structure and feeds soil life. Mix green material (kitchen scraps, fresh cuttings: rich in nitrogen) with brown material (dry leaves, straw: rich in carbon), roughly one part green to two or three parts brown by volume. Keep the pile as damp as a wrung-out sponge, turn it every 1-2 weeks for air, and expect 2-4 months in warm weather. Do not add diseased plants, meat, or fresh manure close to harvest. Finished compost smells earthy and looks dark and crumbly.", "ar": "الكمبوست مخلفات نباتية متحللة تحسن بناء التربة وتغذي كائناتها. اخلط مواد خضراء (بقايا مطبخ وقصاصات طازجة: غنية بالنيتروجين) مع مواد بنية (أوراق جافة وقش: غنية بالكربون) بنسبة حوالي جزء أخضر إلى جزأين أو ثلاثة بنية بالحجم. أبق الكومة رطبة كإسفنجة معصورة، وقلبها كل 1-2 أسبوع للتهوية، وتوقع 2-4 أشهر في الطقس الدافئ. لا تضف نباتات مريضة أو لحوما أو سمادا بلديا طازجا قرب الحصاد. الكمبوست الجاهز رائحته ترابية ولونه داكن ومتفتت."}, "source": "FAO, On-farm composting methods. https://www.fao.org/3/y5104e/y5104e00.htm", "updated": "2026-11", "related": ["npk", "organic_basics"]}, {"id": "rotation", "cat": "cultivation", "title": {"en": "Crop rotation", "ar": "الدورة الزراعية"}, "desc": {"en": "Break pest and disease cycles.", "ar": "اكسر دورات الآفات والأمراض."}, "body": {"en": "Growing the same crop in the same place year after year lets soil-borne diseases and pests build up. Rotate between plant families: for example cereals, then legumes, then vegetables like tomato or potato, then a root or leaf crop. Legumes such as faba bean and clover can add nitrogen to the soil. Tomato, potato, pepper and eggplant belong to the same family (Solanaceae), so they should not follow each other. Keep a simple field history in the app (what was planted where and when) so you can plan the next season.", "ar": "زراعة نفس المحصول في نفس المكان كل عام تسمح بتراكم أمراض التربة والآفات. بدل بين العائلات النباتية: مثلا حبوب ثم بقوليات ثم خضر مثل الطماطم أو البطاطس ثم محصول جذري أو ورقي. البقوليات مثل الفول والبرسيم قد تضيف نيتروجينا للتربة. الطماطم والبطاطس والفلفل والباذنجان من نفس العائلة (الباذنجانية) فلا تتعاقب. احتفظ بسجل بسيط للحقل في التطبيق (ما زرع وأين ومتى) لتخطيط الموسم القادم."}, "source": "FAO, Integrated Pest Management. https://www.fao.org/pest-and-pesticide-management/ipm/integrated-pest-management/en/", "updated": "2026-11", "related": ["ipm", "organic_basics"]}, {"id": "ipm", "cat": "pest", "title": {"en": "Integrated pest management (IPM)", "ar": "المكافحة المتكاملة للآفات"}, "desc": {"en": "A step-by-step approach, chemicals last.", "ar": "نهج متدرج والكيماويات آخر خيار."}, "body": {"en": "IPM combines methods to keep pests below damaging levels with the least risk. Steps: (1) prevent with clean seed, resistant varieties, rotation and good irrigation; (2) scout regularly and identify the problem correctly; (3) set thresholds, because a few insects do not always need action; (4) use cultural, mechanical and biological controls first, such as hand removal, traps, nets and natural enemies; (5) use a pesticide only when needed, choosing a product officially registered for that crop and pest in your country, following the label for dose, protective gear and waiting period before harvest. AgriVision does not give pesticide products or doses.", "ar": "تجمع المكافحة المتكاملة عدة طرق لإبقاء الآفات تحت الحد الضار بأقل مخاطر. الخطوات: (1) الوقاية ببذور نظيفة وأصناف مقاومة ودورة زراعية وري جيد؛ (2) الفحص المنتظم والتعرف الصحيح على المشكلة؛ (3) تحديد حد التدخل فوجود القليل من الحشرات لا يستدعي دائما تدخلا؛ (4) استخدام الطرق الزراعية والميكانيكية والحيوية أولا مثل الإزالة اليدوية والمصائد والشبك والأعداء الطبيعية؛ (5) استخدام المبيد عند الحاجة فقط، باختيار منتج مسجل رسميا للمحصول والآفة في بلدك واتباع النشرة في الجرعة وملابس الوقاية وفترة الأمان قبل الحصاد. التطبيق لا يعطي أسماء مبيدات أو جرعات."}, "source": "FAO, Integrated Pest Management. https://www.fao.org/pest-and-pesticide-management/ipm/integrated-pest-management/en/", "updated": "2026-11", "related": ["scouting", "pesticide_safety"]}, {"id": "scouting", "cat": "pest", "title": {"en": "A weekly scouting routine", "ar": "روتين الفحص الأسبوعي"}, "desc": {"en": "Find problems early.", "ar": "اكتشف المشاكل مبكرا."}, "body": {"en": "Walk the field the same way each week. Check 10-20 plants spread across the field, not only the edges. Look at new growth, old leaves, the underside of leaves, stems and fruit. Note yellowing, spots, holes, sticky honeydew, webbing, wilting, and insects. Take photos in daylight and add them to the crop's health timeline in the app. Compare with last week. Changes in photos are hints, not proof of disease progress, because light and angle change how a leaf looks.", "ar": "امش في الحقل بنفس الطريقة كل أسبوع. افحص 10-20 نباتا موزعة في الحقل وليس الأطراف فقط. انظر للنمو الجديد والأوراق القديمة وأسفل الورقة والساق والثمار. سجل الاصفرار والبقع والثقوب والندوة العسلية والخيوط والذبول والحشرات. صور في ضوء النهار وأضف الصور إلى الخط الزمني لصحة المحصول في التطبيق. قارن بالأسبوع الماضي. تغير الصور إشارة وليس دليلا على تطور المرض لأن الضوء والزاوية يغيران شكل الورقة."}, "source": "University of California IPM, Scouting and monitoring. https://ipm.ucanr.edu/", "updated": "2026-11", "related": ["ipm", "photo_tips"]}, {"id": "photo_tips", "cat": "diseases", "title": {"en": "How to take a good photo for the Plant Doctor", "ar": "كيف تصور صورة جيدة لطبيب النبات"}, "desc": {"en": "Better photos give more reliable results.", "ar": "الصور الأفضل تعطي نتائج أوثق."}, "body": {"en": "Use daylight, no flash. Fill most of the frame with one leaf. Keep the leaf in focus and the background plain if you can (hold a sheet of paper behind it). Photograph the symptom, but also one photo of the whole plant. Take both the top and underside of the leaf. Avoid shadows and wet leaves. The model was trained on single leaves on plain backgrounds, so photos of wide fields, fruit or soil will not work well. If the app says the photo is too dark or blurry, retake it.", "ar": "استخدم ضوء النهار بدون فلاش. اجعل ورقة واحدة تملأ معظم الإطار. حافظ على وضوح الورقة وخلفية بسيطة إن أمكن (ضع ورقة بيضاء خلفها). صور العرض وصورة للنبات كاملا. صور الوجه العلوي والسفلي. تجنب الظلال والأوراق المبتلة. تدرب النموذج على ورقة واحدة بخلفية بسيطة لذلك الصور الواسعة للحقل أو الثمار أو التربة لن تعمل جيدا. إذا قال التطبيق إن الصورة مظلمة أو مهزوزة فأعد التصوير."}, "source": "AgriVision guidance, based on the training data description of PlantVillage. https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset", "updated": "2026-11", "related": ["scouting", "fungal_spread"]}, {"id": "fungal_spread", "cat": "diseases", "title": {"en": "How leaf diseases start and spread", "ar": "كيف تبدأ أمراض الأوراق وتنتشر"}, "desc": {"en": "Moisture is the common factor.", "ar": "الرطوبة هي العامل المشترك."}, "body": {"en": "Most fungal and bacterial leaf diseases need leaf wetness. Spores or bacteria arrive on wind, splashing water, tools, hands, seed, or crop residue. Long wet periods, dense planting and night-time humidity raise risk. Reduce risk by watering at the base in the morning, giving plants space, pruning for airflow, removing diseased leaves and crop residue, disinfecting tools, and rotating crops. Viruses behave differently: insects like whiteflies and aphids spread them, and infected plants cannot be cured. Early detection and removal protect the rest of the field.", "ar": "تحتاج معظم أمراض الأوراق الفطرية والبكتيرية إلى بلل الأوراق. تصل الجراثيم أو البكتيريا بالرياح وتناثر الماء والأدوات والأيدي والبذور وبقايا المحصول. فترات البلل الطويلة والزراعة الكثيفة ورطوبة الليل ترفع الخطر. قلل الخطر بالري عند القاعدة صباحا وترك مسافات وتقليم للتهوية وإزالة الأوراق المريضة والبقايا وتعقيم الأدوات والدورة الزراعية. الفيروسات مختلفة: تنقلها حشرات مثل الذبابة البيضاء والمن والنباتات المصابة لا تعالج. الكشف المبكر والإزالة يحميان باقي الحقل."}, "source": "Cornell Cooperative Extension, plant disease basics. https://cals.cornell.edu/", "updated": "2026-11", "related": ["photo_tips", "ipm"]}, {"id": "heat_stress", "cat": "cultivation", "title": {"en": "Heat stress in crops", "ar": "الإجهاد الحراري في المحاصيل"}, "desc": {"en": "What to watch when it gets very hot.", "ar": "ماذا تراقب عند ارتفاع الحرارة."}, "body": {"en": "Many vegetables suffer above about 35 C: flowers drop, fruit set fails, leaves curl or scorch, and sunburn appears on fruit. Wind and low humidity make it worse. Water in the early morning or evening, mulch the soil, use shade net for sensitive crops, and avoid fertilizing heavily during a heat wave. The weather screen in AgriVision flags days with high forecast temperatures. A forecast is a prediction, not a measurement of what happened in your field.", "ar": "تتأثر خضروات كثيرة فوق حوالي 35 م: تتساقط الأزهار ويفشل العقد وتلتف الأوراق أو تحترق وتظهر لسعة شمس على الثمار. الرياح وانخفاض الرطوبة يزيدان المشكلة. اسق في الصباح الباكر أو المساء وغط التربة بالمهاد واستخدم شبك التظليل للمحاصيل الحساسة وتجنب التسميد الكثيف أثناء موجة الحر. يعلم شاشة الطقس أيام الحرارة العالية المتوقعة. التوقع تنبؤ وليس قياسا لما حدث في حقلك."}, "source": "FAO, Climate-smart agriculture sourcebook. https://www.fao.org/climate-smart-agriculture-sourcebook/", "updated": "2026-11", "related": ["et_kc", "water_saving"]}, {"id": "water_saving", "cat": "sustainability", "title": {"en": "Saving water on the farm", "ar": "توفير الماء في المزرعة"}, "desc": {"en": "Egypt depends on a limited Nile share.", "ar": "مصر تعتمد على حصة محدودة من النيل."}, "body": {"en": "Water is limited, so every liter counts. Practical steps: switch from flood to drip or sprinkler where possible; irrigate by crop need, not by fixed calendar; irrigate early morning or evening; mulch to cut evaporation; level the field and fix leaks; choose crops and varieties that use less water; and record water use to see what works. The analytics screen shows the estimated water you applied. It is based on your entries, not on a meter.", "ar": "المياه محدودة فكل لتر مهم. خطوات عملية: التحول من الغمر إلى التنقيط أو الرش حيثما أمكن؛ الري حسب احتياج المحصول لا بجدول ثابت؛ الري صباحا مبكرا أو مساء؛ استخدام المهاد لتقليل التبخر؛ تسوية الأرض وإصلاح التسريب؛ اختيار محاصيل وأصناف أقل استهلاكا للماء؛ وتسجيل استهلاك الماء لمعرفة ما ينجح. تعرض شاشة التحليلات تقدير الماء المضاف وهو مبني على مدخلاتك وليس على عداد."}, "source": "FAO, Water for sustainable food and agriculture. https://www.fao.org/land-water/water/en/", "updated": "2026-11", "related": ["irrigation_methods", "mulching"]}, {"id": "mulching", "cat": "cultivation", "title": {"en": "Mulching", "ar": "التغطية بالمهاد"}, "desc": {"en": "Cheap way to save water and suppress weeds.", "ar": "طريقة رخيصة لتوفير الماء ومنع الحشائش."}, "body": {"en": "Mulch is a layer of straw, dry leaves, compost or plastic film on the soil. It reduces evaporation, keeps roots cooler, suppresses weeds, and limits soil splash that carries spores onto leaves. Use 5-8 cm of organic mulch and keep it a few centimeters away from stems to avoid rot. In cool, wet conditions heavy mulch can keep soil too wet.", "ar": "المهاد طبقة من القش أو الأوراق الجافة أو الكمبوست أو البلاستيك فوق التربة. يقلل التبخر ويبرد الجذور ويمنع الحشائش ويحد من تناثر التربة التي تنقل الجراثيم للأوراق. استخدم 5-8 سم من المهاد العضوي وأبعده بضعة سنتيمترات عن الساق لتجنب العفن. في الجو البارد الرطب قد يبقي المهاد السميك التربة مبتلة أكثر من اللازم."}, "source": "Penn State Extension, Mulching. https://extension.psu.edu/", "updated": "2026-11", "related": ["water_saving", "organic_basics"]}, {"id": "organic_basics", "cat": "organic", "title": {"en": "Organic farming basics", "ar": "أساسيات الزراعة العضوية"}, "desc": {"en": "Working with the soil system.", "ar": "العمل مع منظومة التربة."}, "body": {"en": "Organic farming avoids synthetic fertilizers and most synthetic pesticides. It relies on rotation, compost, cover crops, resistant varieties, biological control, and careful timing. Certification follows national rules and requires records and inspection, so a farm is not organic just because it avoids chemicals. Yields can be lower in the first years while soil life recovers. Organic does not mean risk-free: some natural products are also hazardous and must be used carefully.", "ar": "تتجنب الزراعة العضوية الأسمدة الصناعية ومعظم المبيدات الصناعية. تعتمد على الدورة الزراعية والكمبوست والمحاصيل الغطائية والأصناف المقاومة والمكافحة الحيوية والتوقيت الدقيق. الاعتماد يتبع قواعد وطنية ويتطلب سجلات وتفتيشا، فالمزرعة لا تصبح عضوية لمجرد تجنب الكيماويات. قد يقل المحصول في السنوات الأولى حتى تتعافى حياة التربة. العضوي لا يعني خاليا من المخاطر فبعض المنتجات الطبيعية خطرة أيضا."}, "source": "FAO, Organic agriculture. https://www.fao.org/organic-agriculture/en/", "updated": "2026-11", "related": ["compost", "rotation"]}, {"id": "pesticide_safety", "cat": "pest", "title": {"en": "Pesticide safety basics", "ar": "أساسيات السلامة عند استخدام المبيدات"}, "desc": {"en": "If you must use one, use it safely.", "ar": "إن اضطررت لاستخدام مبيد فاستخدمه بأمان."}, "body": {"en": "AgriVision does not recommend products or doses. If a pesticide is needed, get advice from a licensed agricultural engineer or extension officer. Use only products registered for your crop and pest in your country. Read the label fully. Wear the protective gear listed. Do not mix or raise the dose beyond the label. Keep children and animals away, never reuse containers for food or water, and respect the waiting period before harvest. Spray in calm weather, not on windy days or in midday heat.", "ar": "لا يوصي التطبيق بمنتجات أو جرعات. إذا لزم مبيد فاطلب المشورة من مهندس زراعي مرخص أو مرشد زراعي. استخدم فقط منتجات مسجلة لمحصولك والآفة في بلدك. اقرأ النشرة كاملة. ارتد ملابس الوقاية المذكورة. لا تخلط ولا ترفع الجرعة فوق النشرة. أبعد الأطفال والحيوانات ولا تعد استخدام العبوات للطعام أو الماء والتزم بفترة الأمان قبل الحصاد. رش في جو هادئ وليس في الرياح أو حر الظهيرة."}, "source": "FAO/WHO, International Code of Conduct on Pesticide Management. https://www.fao.org/pest-and-pesticide-management/pesticide-risk-reduction/code-of-conduct/en/", "updated": "2026-11", "related": ["ipm", "scouting"]}, {"id": "precision_ag", "cat": "modern", "title": {"en": "Modern farming tools you can use today", "ar": "أدوات زراعة حديثة يمكنك استخدامها اليوم"}, "desc": {"en": "Phones, weather data and records go a long way.", "ar": "الهاتف وبيانات الطقس والسجلات تفيد كثيرا."}, "body": {"en": "Precision agriculture means using data to put the right amount of water, nutrients and protection in the right place at the right time. Without sensors you can still: use weather forecasts to time irrigation, keep records of planting, irrigation and problems, photograph crops regularly, use drip irrigation with a timer, and test soil and water in a lab. Satellite imagery, drones and soil sensors add more detail, but they cost money and are not part of this app.", "ar": "الزراعة الدقيقة تعني استخدام البيانات لوضع الكمية المناسبة من الماء والعناصر والحماية في المكان والوقت المناسبين. حتى بدون حساسات يمكنك: استخدام توقعات الطقس لتوقيت الري وتسجيل الزراعة والري والمشاكل وتصوير المحاصيل بانتظام والري بالتنقيط بمؤقت وتحليل التربة والمياه في معمل. الصور الفضائية والطائرات المسيرة وحساسات التربة تضيف تفاصيل لكنها مكلفة وليست جزءا من هذا التطبيق."}, "source": "FAO, Digital agriculture. https://www.fao.org/digital-agriculture/en/", "updated": "2026-11", "related": ["et_kc", "scouting"]}, {"id": "seed_selection", "cat": "cultivation", "title": {"en": "Choosing and keeping good seed", "ar": "اختيار البذور وحفظها"}, "desc": {"en": "Healthy start, healthy crop.", "ar": "بداية سليمة لمحصول سليم."}, "body": {"en": "Buy certified seed or seedlings from a trusted source. Check variety suitability for your season, disease resistance, and germination rate. Many diseases such as bacterial spot and mosaic viruses travel on seed. If you save seed, take it only from healthy plants, dry it well, and store it cool, dry and labelled. Hybrid seed will not give the same plants if saved.", "ar": "اشتر بذورا أو شتلات معتمدة من مصدر موثوق. تحقق من ملاءمة الصنف لموسمك ومقاومته للأمراض ونسبة الإنبات. أمراض كثيرة مثل التبقع البكتيري وفيروسات الموزايك تنتقل بالبذور. إذا حفظت البذور فخذها من نباتات سليمة فقط وجففها جيدا وخزنها باردة وجافة ومعنونة. بذور الهجن لا تعطي نفس النباتات إذا حفظت."}, "source": "FAO, Quality declared seed. https://www.fao.org/seeds-toolkit/", "updated": "2026-11", "related": ["rotation", "fungal_spread"]}]
+[
+ {
+  "id": "et_kc",
+  "cat": "irrigation",
+  "title": {
+   "en": "How plants use water: ET and Kc",
+   "ar": "كيف تستهلك النباتات الماء: التبخر-نتح ومعامل المحصول"
+  },
+  "desc": {
+   "en": "The idea behind the irrigation planner.",
+   "ar": "الفكرة وراء مخطط الري في التطبيق."
+  },
+  "body": {
+   "en": "Plants lose water through evapotranspiration (ET): evaporation from soil plus transpiration from leaves. Weather drives a reference value called ET0 (mm per day), which depends on temperature, humidity, wind and sunshine. A crop uses a fraction of ET0 that changes during the season. That fraction is the crop coefficient Kc. Crop water use is ETc = ET0 x Kc. Kc is low at emergence, rises as the canopy grows, stays high in mid-season, and falls near maturity. Rain that soaks in reduces what you need to apply. AgriVision uses forecast ET0 and rain from Open-Meteo and typical Kc values from FAO-56. These are estimates, not measurements of your field. Soil, salinity, variety and local practice change the real need.",
+   "ar": "تفقد النباتات الماء بالتبخر-نتح: تبخر من التربة ونتح من الأوراق. يتحدد قيمة مرجعية اسمها ET0 (ملم/يوم) من الطقس: الحرارة والرطوبة والرياح والشمس. يستهلك المحصول جزءا من ET0 يتغير خلال الموسم، وهو معامل المحصول Kc. استهلاك المحصول = ET0 × Kc. يكون Kc منخفضا عند الإنبات ويرتفع مع نمو المجموع الخضري ويثبت في منتصف الموسم ثم ينخفض قرب النضج. المطر الذي يتسرب للتربة يقلل ما تحتاج إضافته. يستخدم التطبيق ET0 والمطر المتوقعين من Open-Meteo وقيم Kc النموذجية من FAO-56. هذه تقديرات وليست قياسات لحقلك؛ التربة والملوحة والصنف والممارسات المحلية تغير الاحتياج الفعلي."
+  },
+  "source": "Allen, R.G. et al. (1998). Crop evapotranspiration, FAO Irrigation and Drainage Paper 56. https://www.fao.org/4/x0490e/x0490e00.htm",
+  "updated": "2026-11",
+  "related": [
+   "soil_water",
+   "irrigation_methods"
+  ]
+ },
+ {
+  "id": "soil_water",
+  "cat": "soil",
+  "title": {
+   "en": "Soil texture and how much water it holds",
+   "ar": "قوام التربة وكم ماء تحتفظ به"
+  },
+  "desc": {
+   "en": "Sand, loam and clay behave differently.",
+   "ar": "الرمل والطمي والطين يتصرفون بشكل مختلف."
+  },
+  "body": {
+   "en": "Sandy soil drains fast and holds little water, so it needs small, frequent irrigations. Clay holds much more water but releases it slowly and can become waterlogged. Loam is in between. The water plants can easily take is only part of what the soil holds: roots struggle once most of it is used. A simple field check: squeeze a handful of moist soil. Sandy soil falls apart, loam holds a shape and crumbles, clay forms a sticky ribbon. In AgriVision the soil type you pick on the farm sets how much water the soil can supply between irrigations. It is a rough default, so adjust the schedule from what you see in the field.",
+   "ar": "التربة الرملية تصرف الماء بسرعة وتحتفظ بقليل منه، فتحتاج ريات صغيرة متقاربة. الطينية تحتفظ بماء أكثر وتطلقه ببطء وقد تتشبع بالماء. الطميية بينهما. الماء السهل على النبات جزء فقط مما تحتفظ به التربة، وتجهد الجذور عند استهلاك معظمه. اختبار حقلي بسيط: اضغط حفنة تربة رطبة؛ الرملية تتفتت والطميية تحتفظ بشكلها ثم تتفتت والطينية تكون شريطا لزجا. في التطبيق يحدد نوع التربة في المزرعة كمية الماء التي تقدمها بين الريات. هذه قيمة تقريبية فعدل الجدول بحسب ما تراه في الحقل."
+  },
+  "source": "FAO, Irrigation Water Management: Irrigation Scheduling (Training Manual 4). https://www.fao.org/4/t7202e/t7202e00.htm",
+  "updated": "2026-11",
+  "related": [
+   "et_kc",
+   "soil_ph"
+  ]
+ },
+ {
+  "id": "irrigation_methods",
+  "cat": "irrigation",
+  "title": {
+   "en": "Drip, sprinkler and surface irrigation",
+   "ar": "الري بالتنقيط والرش والسطحي"
+  },
+  "desc": {
+   "en": "Efficiency differs a lot between methods.",
+   "ar": "تختلف الكفاءة كثيرا بين الطرق."
+  },
+  "body": {
+   "en": "Surface (flood or furrow) irrigation is cheap but a large share of water is lost to runoff and deep percolation; typical application efficiency is around 50-60%. Sprinklers are around 70-80% and are affected by wind and heat. Drip puts water near the roots and often reaches 85-90% when well maintained, and it keeps leaves dry, which helps against many leaf diseases. Efficiency numbers are typical ranges, not guarantees. AgriVision divides the net crop need by an efficiency for your chosen method to estimate the water to apply. Check emitters and filters regularly: clogging is the most common reason drip systems fail.",
+   "ar": "الري السطحي (بالغمر أو الخطوط) رخيص لكن جزءا كبيرا من الماء يضيع في الجريان والتسرب العميق، وكفاءته المعتادة نحو 50-60%. الرش حوالي 70-80% ويتأثر بالرياح والحرارة. التنقيط يضع الماء قرب الجذور وتصل كفاءته غالبا إلى 85-90% مع الصيانة الجيدة، ويبقي الأوراق جافة فيقلل أمراضا كثيرة. هذه نطاقات معتادة وليست ضمانا. يقسم التطبيق الاحتياج الصافي للمحصول على كفاءة الطريقة المختارة لتقدير الماء المضاف. افحص النقاطات والفلاتر باستمرار فالانسداد أشهر سبب لفشل التنقيط."
+  },
+  "source": "FAO, Irrigation Water Management: Irrigation Methods (Training Manual 5). https://www.fao.org/4/s8684e/s8684e00.htm",
+  "updated": "2026-11",
+  "related": [
+   "et_kc",
+   "water_saving"
+  ]
+ },
+ {
+  "id": "over_under",
+  "cat": "irrigation",
+  "title": {
+   "en": "Signs of too much or too little water",
+   "ar": "علامات زيادة أو نقص الماء"
+  },
+  "desc": {
+   "en": "Wilting is not always thirst.",
+   "ar": "الذبول ليس دائما عطشا."
+  },
+  "body": {
+   "en": "Under-watering: leaves droop in the morning, edges turn dry and brown, growth slows, soil is dry deep down. Over-watering: lower leaves yellow, soil stays soggy, roots turn brown or soft, and fungus gnats or root rots appear. Both can make plants wilt, so check the soil before adding water. Push a finger or a stick 5-10 cm into the soil. If it is wet, wait. Water deeply and less often rather than a little every day, so roots grow deeper. Record your irrigation in the app so the schedule starts from what really happened.",
+   "ar": "نقص الماء: تتدلى الأوراق صباحا وتجف الحواف وتبنى، وينخفض النمو وتجف التربة في العمق. زيادة الماء: اصفرار الأوراق السفلية وبقاء التربة غارقة وتحول الجذور للبني أو الطرية وظهور أعفان الجذور. كلاهما قد يسبب ذبولا لذلك افحص التربة قبل الري: أدخل إصبعا أو عودا 5-10 سم في التربة، فإن كانت مبتلة فانتظر. اسق بعمق وبفترات أبعد بدلا من القليل يوميا لتنمو الجذور أعمق. سجل ريك في التطبيق ليبدأ الجدول مما حدث فعلا."
+  },
+  "source": "Penn State Extension, Watering vegetable gardens. https://extension.psu.edu/",
+  "updated": "2026-11",
+  "related": [
+   "soil_water",
+   "irrigation_methods"
+  ]
+ },
+ {
+  "id": "soil_ph",
+  "cat": "soil",
+  "title": {
+   "en": "Soil pH, salinity and nutrients",
+   "ar": "حموضة التربة والملوحة والعناصر"
+  },
+  "desc": {
+   "en": "Why a soil test is worth doing.",
+   "ar": "لماذا يستحق تحليل التربة العناء."
+  },
+  "body": {
+   "en": "Soil pH controls which nutrients plants can take up. Most crops do well between pH 6.0 and 7.0. Many Egyptian soils are alkaline, which can lock up iron, zinc and manganese and cause yellowing between leaf veins. Salinity, from salty irrigation water or poor drainage, burns leaf edges and stunts growth. Leaching with extra good-quality water and improving drainage help. A lab soil and water test gives real numbers for pH, salinity (EC) and nutrients; the app cannot measure them. Take samples from several spots, mix them, and use a certified lab or your extension office.",
+   "ar": "تتحكم حموضة التربة في العناصر التي يمكن للنبات امتصاصها. تنجح معظم المحاصيل بين pH 6.0 و7.0. كثير من الأراضي المصرية قلوية مما قد يثبت الحديد والزنك والمنجنيز ويسبب اصفرارا بين العروق. الملوحة من مياه ري مالحة أو صرف سيئ تحرق حواف الأوراق وتقزم النمو. يساعد الغسيل بماء جيد زائد وتحسين الصرف. يعطيك تحليل التربة والمياه في معمل أرقاما حقيقية للـ pH والملوحة (EC) والعناصر، ولا يستطيع التطبيق قياسها. خذ عينات من عدة مواضع واخلطها واستخدم معملا معتمدا أو مكتب الإرشاد."
+  },
+  "source": "FAO Soils Portal. https://www.fao.org/soils-portal/en/",
+  "updated": "2026-11",
+  "related": [
+   "npk",
+   "soil_water"
+  ]
+ },
+ {
+  "id": "npk",
+  "cat": "nutrition",
+  "title": {
+   "en": "NPK and common deficiency signs",
+   "ar": "النيتروجين والفوسفور والبوتاسيوم وعلامات النقص"
+  },
+  "desc": {
+   "en": "What the three main nutrients do.",
+   "ar": "دور العناصر الثلاثة الرئيسية."
+  },
+  "body": {
+   "en": "Nitrogen (N) drives leaf growth; deficiency shows as pale yellow older leaves. Phosphorus (P) supports roots, flowering and early growth; deficiency can give purplish leaves and slow growth in cool soil. Potassium (K) helps water balance and fruit quality; deficiency scorches leaf edges on older leaves. Many other problems look similar: disease, drought, salinity and high pH can all cause yellowing. Do not guess fertilizer rates from a photo. Use a soil test and the recommendation for your crop and region. Too much nitrogen gives soft growth that attracts pests and diseases.",
+   "ar": "النيتروجين (N) يقود نمو الأوراق، ونقصه يظهر كاصفرار شاحب في الأوراق الأكبر. الفوسفور (P) يدعم الجذور والإزهار والنمو المبكر، ونقصه قد يعطي أوراقا أرجوانية ونموا بطيئا في التربة الباردة. البوتاسيوم (K) يساعد على اتزان الماء وجودة الثمار، ونقصه يحرق حواف الأوراق الأكبر. مشاكل كثيرة تشبه ذلك: الأمراض والجفاف والملوحة وارتفاع pH كلها قد تسبب الاصفرار. لا تخمن معدلات التسميد من صورة؛ استخدم تحليل التربة وتوصية محصولك ومنطقتك. زيادة النيتروجين تعطي نموا غضا يجذب الآفات والأمراض."
+  },
+  "source": "FAO, Plant nutrition for food security (Fertilizer and Plant Nutrition Bulletin 16). https://www.fao.org/3/a0443e/a0443e.pdf",
+  "updated": "2026-11",
+  "related": [
+   "soil_ph",
+   "compost"
+  ]
+ },
+ {
+  "id": "compost",
+  "cat": "organic",
+  "title": {
+   "en": "Making compost at home or on the farm",
+   "ar": "عمل الكمبوست في البيت أو المزرعة"
+  },
+  "desc": {
+   "en": "Turn plant waste into soil food.",
+   "ar": "حول مخلفات النبات إلى غذاء للتربة."
+  },
+  "body": {
+   "en": "Compost is decomposed plant waste that improves soil structure and feeds soil life. Mix green material (kitchen scraps, fresh cuttings: rich in nitrogen) with brown material (dry leaves, straw: rich in carbon), roughly one part green to two or three parts brown by volume. Keep the pile as damp as a wrung-out sponge, turn it every 1-2 weeks for air, and expect 2-4 months in warm weather. Do not add diseased plants, meat, or fresh manure close to harvest. Finished compost smells earthy and looks dark and crumbly.",
+   "ar": "الكمبوست مخلفات نباتية متحللة تحسن بناء التربة وتغذي كائناتها. اخلط مواد خضراء (بقايا مطبخ وقصاصات طازجة: غنية بالنيتروجين) مع مواد بنية (أوراق جافة وقش: غنية بالكربون) بنسبة حوالي جزء أخضر إلى جزأين أو ثلاثة بنية بالحجم. أبق الكومة رطبة كإسفنجة معصورة، وقلبها كل 1-2 أسبوع للتهوية، وتوقع 2-4 أشهر في الطقس الدافئ. لا تضف نباتات مريضة أو لحوما أو سمادا بلديا طازجا قرب الحصاد. الكمبوست الجاهز رائحته ترابية ولونه داكن ومتفتت."
+  },
+  "source": "FAO, On-farm composting methods. https://www.fao.org/3/y5104e/y5104e00.htm",
+  "updated": "2026-11",
+  "related": [
+   "npk",
+   "organic_basics"
+  ]
+ },
+ {
+  "id": "rotation",
+  "cat": "cultivation",
+  "title": {
+   "en": "Crop rotation",
+   "ar": "الدورة الزراعية"
+  },
+  "desc": {
+   "en": "Break pest and disease cycles.",
+   "ar": "اكسر دورات الآفات والأمراض."
+  },
+  "body": {
+   "en": "Growing the same crop in the same place year after year lets soil-borne diseases and pests build up. Rotate between plant families: for example cereals, then legumes, then vegetables like tomato or potato, then a root or leaf crop. Legumes such as faba bean and clover can add nitrogen to the soil. Tomato, potato, pepper and eggplant belong to the same family (Solanaceae), so they should not follow each other. Keep a simple field history in the app (what was planted where and when) so you can plan the next season.",
+   "ar": "زراعة نفس المحصول في نفس المكان كل عام تسمح بتراكم أمراض التربة والآفات. بدل بين العائلات النباتية: مثلا حبوب ثم بقوليات ثم خضر مثل الطماطم أو البطاطس ثم محصول جذري أو ورقي. البقوليات مثل الفول والبرسيم قد تضيف نيتروجينا للتربة. الطماطم والبطاطس والفلفل والباذنجان من نفس العائلة (الباذنجانية) فلا تتعاقب. احتفظ بسجل بسيط للحقل في التطبيق (ما زرع وأين ومتى) لتخطيط الموسم القادم."
+  },
+  "source": "FAO, Integrated Pest Management. https://www.fao.org/pest-and-pesticide-management/ipm/integrated-pest-management/en/",
+  "updated": "2026-11",
+  "related": [
+   "ipm",
+   "organic_basics"
+  ]
+ },
+ {
+  "id": "ipm",
+  "cat": "pest",
+  "title": {
+   "en": "Integrated pest management (IPM)",
+   "ar": "المكافحة المتكاملة للآفات"
+  },
+  "desc": {
+   "en": "A step-by-step approach, chemicals last.",
+   "ar": "نهج متدرج والكيماويات آخر خيار."
+  },
+  "body": {
+   "en": "IPM combines methods to keep pests below damaging levels with the least risk. Steps: (1) prevent with clean seed, resistant varieties, rotation and good irrigation; (2) scout regularly and identify the problem correctly; (3) set thresholds, because a few insects do not always need action; (4) use cultural, mechanical and biological controls first, such as hand removal, traps, nets and natural enemies; (5) use a pesticide only when needed, choosing a product officially registered for that crop and pest in your country, following the label for dose, protective gear and waiting period before harvest. AgriVision does not give pesticide products or doses.",
+   "ar": "تجمع المكافحة المتكاملة عدة طرق لإبقاء الآفات تحت الحد الضار بأقل مخاطر. الخطوات: (1) الوقاية ببذور نظيفة وأصناف مقاومة ودورة زراعية وري جيد؛ (2) الفحص المنتظم والتعرف الصحيح على المشكلة؛ (3) تحديد حد التدخل فوجود القليل من الحشرات لا يستدعي دائما تدخلا؛ (4) استخدام الطرق الزراعية والميكانيكية والحيوية أولا مثل الإزالة اليدوية والمصائد والشبك والأعداء الطبيعية؛ (5) استخدام المبيد عند الحاجة فقط، باختيار منتج مسجل رسميا للمحصول والآفة في بلدك واتباع النشرة في الجرعة وملابس الوقاية وفترة الأمان قبل الحصاد. التطبيق لا يعطي أسماء مبيدات أو جرعات."
+  },
+  "source": "FAO, Integrated Pest Management. https://www.fao.org/pest-and-pesticide-management/ipm/integrated-pest-management/en/",
+  "updated": "2026-11",
+  "related": [
+   "scouting",
+   "pesticide_safety"
+  ]
+ },
+ {
+  "id": "scouting",
+  "cat": "pest",
+  "title": {
+   "en": "A weekly scouting routine",
+   "ar": "روتين الفحص الأسبوعي"
+  },
+  "desc": {
+   "en": "Find problems early.",
+   "ar": "اكتشف المشاكل مبكرا."
+  },
+  "body": {
+   "en": "Walk the field the same way each week. Check 10-20 plants spread across the field, not only the edges. Look at new growth, old leaves, the underside of leaves, stems and fruit. Note yellowing, spots, holes, sticky honeydew, webbing, wilting, and insects. Take photos in daylight and add them to the crop's health timeline in the app. Compare with last week. Changes in photos are hints, not proof of disease progress, because light and angle change how a leaf looks.",
+   "ar": "امش في الحقل بنفس الطريقة كل أسبوع. افحص 10-20 نباتا موزعة في الحقل وليس الأطراف فقط. انظر للنمو الجديد والأوراق القديمة وأسفل الورقة والساق والثمار. سجل الاصفرار والبقع والثقوب والندوة العسلية والخيوط والذبول والحشرات. صور في ضوء النهار وأضف الصور إلى الخط الزمني لصحة المحصول في التطبيق. قارن بالأسبوع الماضي. تغير الصور إشارة وليس دليلا على تطور المرض لأن الضوء والزاوية يغيران شكل الورقة."
+  },
+  "source": "University of California IPM, Scouting and monitoring. https://ipm.ucanr.edu/",
+  "updated": "2026-11",
+  "related": [
+   "ipm",
+   "photo_tips"
+  ]
+ },
+ {
+  "id": "photo_tips",
+  "cat": "diseases",
+  "title": {
+   "en": "How to take a good photo for the Plant Doctor",
+   "ar": "كيف تصور صورة جيدة لطبيب النبات"
+  },
+  "desc": {
+   "en": "Better photos give more reliable results.",
+   "ar": "الصور الأفضل تعطي نتائج أوثق."
+  },
+  "body": {
+   "en": "Use daylight, no flash. Fill most of the frame with one leaf. Keep the leaf in focus and the background plain if you can (hold a sheet of paper behind it). Photograph the symptom, but also one photo of the whole plant. Take both the top and underside of the leaf. Avoid shadows and wet leaves. The model was trained on single leaves on plain backgrounds, so photos of wide fields, fruit or soil will not work well. If the app says the photo is too dark or blurry, retake it.",
+   "ar": "استخدم ضوء النهار بدون فلاش. اجعل ورقة واحدة تملأ معظم الإطار. حافظ على وضوح الورقة وخلفية بسيطة إن أمكن (ضع ورقة بيضاء خلفها). صور العرض وصورة للنبات كاملا. صور الوجه العلوي والسفلي. تجنب الظلال والأوراق المبتلة. تدرب النموذج على ورقة واحدة بخلفية بسيطة لذلك الصور الواسعة للحقل أو الثمار أو التربة لن تعمل جيدا. إذا قال التطبيق إن الصورة مظلمة أو مهزوزة فأعد التصوير."
+  },
+  "source": "AgriVision guidance, based on the training data description of PlantVillage. https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset",
+  "updated": "2026-11",
+  "related": [
+   "scouting",
+   "fungal_spread"
+  ]
+ },
+ {
+  "id": "fungal_spread",
+  "cat": "diseases",
+  "title": {
+   "en": "How leaf diseases start and spread",
+   "ar": "كيف تبدأ أمراض الأوراق وتنتشر"
+  },
+  "desc": {
+   "en": "Moisture is the common factor.",
+   "ar": "الرطوبة هي العامل المشترك."
+  },
+  "body": {
+   "en": "Most fungal and bacterial leaf diseases need leaf wetness. Spores or bacteria arrive on wind, splashing water, tools, hands, seed, or crop residue. Long wet periods, dense planting and night-time humidity raise risk. Reduce risk by watering at the base in the morning, giving plants space, pruning for airflow, removing diseased leaves and crop residue, disinfecting tools, and rotating crops. Viruses behave differently: insects like whiteflies and aphids spread them, and infected plants cannot be cured. Early detection and removal protect the rest of the field.",
+   "ar": "تحتاج معظم أمراض الأوراق الفطرية والبكتيرية إلى بلل الأوراق. تصل الجراثيم أو البكتيريا بالرياح وتناثر الماء والأدوات والأيدي والبذور وبقايا المحصول. فترات البلل الطويلة والزراعة الكثيفة ورطوبة الليل ترفع الخطر. قلل الخطر بالري عند القاعدة صباحا وترك مسافات وتقليم للتهوية وإزالة الأوراق المريضة والبقايا وتعقيم الأدوات والدورة الزراعية. الفيروسات مختلفة: تنقلها حشرات مثل الذبابة البيضاء والمن والنباتات المصابة لا تعالج. الكشف المبكر والإزالة يحميان باقي الحقل."
+  },
+  "source": "Cornell Cooperative Extension, plant disease basics. https://cals.cornell.edu/",
+  "updated": "2026-11",
+  "related": [
+   "photo_tips",
+   "ipm"
+  ]
+ },
+ {
+  "id": "heat_stress",
+  "cat": "cultivation",
+  "title": {
+   "en": "Heat stress in crops",
+   "ar": "الإجهاد الحراري في المحاصيل"
+  },
+  "desc": {
+   "en": "What to watch when it gets very hot.",
+   "ar": "ماذا تراقب عند ارتفاع الحرارة."
+  },
+  "body": {
+   "en": "Many vegetables suffer above about 35 C: flowers drop, fruit set fails, leaves curl or scorch, and sunburn appears on fruit. Wind and low humidity make it worse. Water in the early morning or evening, mulch the soil, use shade net for sensitive crops, and avoid fertilizing heavily during a heat wave. The weather screen in AgriVision flags days with high forecast temperatures. A forecast is a prediction, not a measurement of what happened in your field.",
+   "ar": "تتأثر خضروات كثيرة فوق حوالي 35 م: تتساقط الأزهار ويفشل العقد وتلتف الأوراق أو تحترق وتظهر لسعة شمس على الثمار. الرياح وانخفاض الرطوبة يزيدان المشكلة. اسق في الصباح الباكر أو المساء وغط التربة بالمهاد واستخدم شبك التظليل للمحاصيل الحساسة وتجنب التسميد الكثيف أثناء موجة الحر. يعلم شاشة الطقس أيام الحرارة العالية المتوقعة. التوقع تنبؤ وليس قياسا لما حدث في حقلك."
+  },
+  "source": "FAO, Climate-smart agriculture sourcebook.",
+  "updated": "2026-11",
+  "related": [
+   "et_kc",
+   "water_saving"
+  ]
+ },
+ {
+  "id": "water_saving",
+  "cat": "sustainability",
+  "title": {
+   "en": "Saving water on the farm",
+   "ar": "توفير الماء في المزرعة"
+  },
+  "desc": {
+   "en": "Egypt depends on a limited Nile share.",
+   "ar": "مصر تعتمد على حصة محدودة من النيل."
+  },
+  "body": {
+   "en": "Water is limited, so every liter counts. Practical steps: switch from flood to drip or sprinkler where possible; irrigate by crop need, not by fixed calendar; irrigate early morning or evening; mulch to cut evaporation; level the field and fix leaks; choose crops and varieties that use less water; and record water use to see what works. The analytics screen shows the estimated water you applied. It is based on your entries, not on a meter.",
+   "ar": "المياه محدودة فكل لتر مهم. خطوات عملية: التحول من الغمر إلى التنقيط أو الرش حيثما أمكن؛ الري حسب احتياج المحصول لا بجدول ثابت؛ الري صباحا مبكرا أو مساء؛ استخدام المهاد لتقليل التبخر؛ تسوية الأرض وإصلاح التسريب؛ اختيار محاصيل وأصناف أقل استهلاكا للماء؛ وتسجيل استهلاك الماء لمعرفة ما ينجح. تعرض شاشة التحليلات تقدير الماء المضاف وهو مبني على مدخلاتك وليس على عداد."
+  },
+  "source": "FAO, Water for sustainable food and agriculture. https://www.fao.org/land-water/water/en/",
+  "updated": "2026-11",
+  "related": [
+   "irrigation_methods",
+   "mulching"
+  ]
+ },
+ {
+  "id": "mulching",
+  "cat": "cultivation",
+  "title": {
+   "en": "Mulching",
+   "ar": "التغطية بالمهاد"
+  },
+  "desc": {
+   "en": "Cheap way to save water and suppress weeds.",
+   "ar": "طريقة رخيصة لتوفير الماء ومنع الحشائش."
+  },
+  "body": {
+   "en": "Mulch is a layer of straw, dry leaves, compost or plastic film on the soil. It reduces evaporation, keeps roots cooler, suppresses weeds, and limits soil splash that carries spores onto leaves. Use 5-8 cm of organic mulch and keep it a few centimeters away from stems to avoid rot. In cool, wet conditions heavy mulch can keep soil too wet.",
+   "ar": "المهاد طبقة من القش أو الأوراق الجافة أو الكمبوست أو البلاستيك فوق التربة. يقلل التبخر ويبرد الجذور ويمنع الحشائش ويحد من تناثر التربة التي تنقل الجراثيم للأوراق. استخدم 5-8 سم من المهاد العضوي وأبعده بضعة سنتيمترات عن الساق لتجنب العفن. في الجو البارد الرطب قد يبقي المهاد السميك التربة مبتلة أكثر من اللازم."
+  },
+  "source": "Penn State Extension, Mulching. https://extension.psu.edu/",
+  "updated": "2026-11",
+  "related": [
+   "water_saving",
+   "organic_basics"
+  ]
+ },
+ {
+  "id": "organic_basics",
+  "cat": "organic",
+  "title": {
+   "en": "Organic farming basics",
+   "ar": "أساسيات الزراعة العضوية"
+  },
+  "desc": {
+   "en": "Working with the soil system.",
+   "ar": "العمل مع منظومة التربة."
+  },
+  "body": {
+   "en": "Organic farming avoids synthetic fertilizers and most synthetic pesticides. It relies on rotation, compost, cover crops, resistant varieties, biological control, and careful timing. Certification follows national rules and requires records and inspection, so a farm is not organic just because it avoids chemicals. Yields can be lower in the first years while soil life recovers. Organic does not mean risk-free: some natural products are also hazardous and must be used carefully.",
+   "ar": "تتجنب الزراعة العضوية الأسمدة الصناعية ومعظم المبيدات الصناعية. تعتمد على الدورة الزراعية والكمبوست والمحاصيل الغطائية والأصناف المقاومة والمكافحة الحيوية والتوقيت الدقيق. الاعتماد يتبع قواعد وطنية ويتطلب سجلات وتفتيشا، فالمزرعة لا تصبح عضوية لمجرد تجنب الكيماويات. قد يقل المحصول في السنوات الأولى حتى تتعافى حياة التربة. العضوي لا يعني خاليا من المخاطر فبعض المنتجات الطبيعية خطرة أيضا."
+  },
+  "source": "FAO, Organic agriculture.",
+  "updated": "2026-11",
+  "related": [
+   "compost",
+   "rotation"
+  ]
+ },
+ {
+  "id": "pesticide_safety",
+  "cat": "pest",
+  "title": {
+   "en": "Pesticide safety basics",
+   "ar": "أساسيات السلامة عند استخدام المبيدات"
+  },
+  "desc": {
+   "en": "If you must use one, use it safely.",
+   "ar": "إن اضطررت لاستخدام مبيد فاستخدمه بأمان."
+  },
+  "body": {
+   "en": "AgriVision does not recommend products or doses. If a pesticide is needed, get advice from a licensed agricultural engineer or extension officer. Use only products registered for your crop and pest in your country. Read the label fully. Wear the protective gear listed. Do not mix or raise the dose beyond the label. Keep children and animals away, never reuse containers for food or water, and respect the waiting period before harvest. Spray in calm weather, not on windy days or in midday heat.",
+   "ar": "لا يوصي التطبيق بمنتجات أو جرعات. إذا لزم مبيد فاطلب المشورة من مهندس زراعي مرخص أو مرشد زراعي. استخدم فقط منتجات مسجلة لمحصولك والآفة في بلدك. اقرأ النشرة كاملة. ارتد ملابس الوقاية المذكورة. لا تخلط ولا ترفع الجرعة فوق النشرة. أبعد الأطفال والحيوانات ولا تعد استخدام العبوات للطعام أو الماء والتزم بفترة الأمان قبل الحصاد. رش في جو هادئ وليس في الرياح أو حر الظهيرة."
+  },
+  "source": "FAO/WHO, International Code of Conduct on Pesticide Management.",
+  "updated": "2026-11",
+  "related": [
+   "ipm",
+   "scouting"
+  ]
+ },
+ {
+  "id": "precision_ag",
+  "cat": "modern",
+  "title": {
+   "en": "Modern farming tools you can use today",
+   "ar": "أدوات زراعة حديثة يمكنك استخدامها اليوم"
+  },
+  "desc": {
+   "en": "Phones, weather data and records go a long way.",
+   "ar": "الهاتف وبيانات الطقس والسجلات تفيد كثيرا."
+  },
+  "body": {
+   "en": "Precision agriculture means using data to put the right amount of water, nutrients and protection in the right place at the right time. Without sensors you can still: use weather forecasts to time irrigation, keep records of planting, irrigation and problems, photograph crops regularly, use drip irrigation with a timer, and test soil and water in a lab. Satellite imagery, drones and soil sensors add more detail, but they cost money and are not part of this app.",
+   "ar": "الزراعة الدقيقة تعني استخدام البيانات لوضع الكمية المناسبة من الماء والعناصر والحماية في المكان والوقت المناسبين. حتى بدون حساسات يمكنك: استخدام توقعات الطقس لتوقيت الري وتسجيل الزراعة والري والمشاكل وتصوير المحاصيل بانتظام والري بالتنقيط بمؤقت وتحليل التربة والمياه في معمل. الصور الفضائية والطائرات المسيرة وحساسات التربة تضيف تفاصيل لكنها مكلفة وليست جزءا من هذا التطبيق."
+  },
+  "source": "FAO, Digital agriculture. https://www.fao.org/digital-agriculture/en/",
+  "updated": "2026-11",
+  "related": [
+   "et_kc",
+   "scouting"
+  ]
+ },
+ {
+  "id": "seed_selection",
+  "cat": "cultivation",
+  "title": {
+   "en": "Choosing and keeping good seed",
+   "ar": "اختيار البذور وحفظها"
+  },
+  "desc": {
+   "en": "Healthy start, healthy crop.",
+   "ar": "بداية سليمة لمحصول سليم."
+  },
+  "body": {
+   "en": "Buy certified seed or seedlings from a trusted source. Check variety suitability for your season, disease resistance, and germination rate. Many diseases such as bacterial spot and mosaic viruses travel on seed. If you save seed, take it only from healthy plants, dry it well, and store it cool, dry and labelled. Hybrid seed will not give the same plants if saved.",
+   "ar": "اشتر بذورا أو شتلات معتمدة من مصدر موثوق. تحقق من ملاءمة الصنف لموسمك ومقاومته للأمراض ونسبة الإنبات. أمراض كثيرة مثل التبقع البكتيري وفيروسات الموزايك تنتقل بالبذور. إذا حفظت البذور فخذها من نباتات سليمة فقط وجففها جيدا وخزنها باردة وجافة ومعنونة. بذور الهجن لا تعطي نفس النباتات إذا حفظت."
+  },
+  "source": "FAO, Quality declared seed.",
+  "updated": "2026-11",
+  "related": [
+   "rotation",
+   "fungal_spread"
+  ]
+ }
+]
