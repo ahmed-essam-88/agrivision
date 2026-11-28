@@ -21,6 +21,7 @@ class MoreScreen extends StatelessWidget {
       item(Icons.forum_outlined, context.tr('المجتمع', 'Community'), context.tr('أسئلة وتجارب المزارعين', 'Farmer questions and experiences'), const CommunityScreen()),
       item(Icons.fact_check_outlined, context.tr('عن نموذج التشخيص', 'About the diagnosis model'), context.tr('الدقة الحقيقية وحدودها', 'Real accuracy and limits'), const ModelInfoScreen()),
       item(Icons.person_outline, context.tr('الملف والإعدادات', 'Profile and settings'), context.tr('الحساب واللغة والبيانات', 'Account, language, data'), const ProfileScreen()),
+      ListTile(leading: const Icon(Icons.code), title: Text(context.tr('المطوّر', 'Developer')), subtitle: const Text('احمد عصام محمد توفيق حسن')),
     ]));
   }
 }
