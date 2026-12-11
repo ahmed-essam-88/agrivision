@@ -1,7 +1,7 @@
 name: agrivision
 description: "AgriVision: smart agriculture and plant health."
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.0.1+9
 
 environment:
   sdk: ^3.14.0
