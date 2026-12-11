@@ -32,11 +32,14 @@ jobs:
           FB_PROJECT_ID: ${{ secrets.FB_PROJECT_ID }}
           FB_SENDER_ID: ${{ secrets.FB_SENDER_ID }}
         run: |
+          for i in 1 2 3 4; do
           flutter build apk --release \
             --dart-define=FB_API_KEY="$FB_API_KEY" \
             --dart-define=FB_APP_ID="$FB_APP_ID" \
             --dart-define=FB_PROJECT_ID="$FB_PROJECT_ID" \
-            --dart-define=FB_SENDER_ID="$FB_SENDER_ID"
+            --dart-define=FB_SENDER_ID="$FB_SENDER_ID" && break
+          echo "attempt $i failed; sleeping"; sleep 90
+          done
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
