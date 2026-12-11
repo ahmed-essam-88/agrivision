@@ -32,7 +32,7 @@ jobs:
           FB_PROJECT_ID: ${{ secrets.FB_PROJECT_ID }}
           FB_SENDER_ID: ${{ secrets.FB_SENDER_ID }}
         run: |
-          flutter build apk --release --build-number ${{ github.run_number }} \
+          flutter build apk --release \
             --dart-define=FB_API_KEY="$FB_API_KEY" \
             --dart-define=FB_APP_ID="$FB_APP_ID" \
             --dart-define=FB_PROJECT_ID="$FB_PROJECT_ID" \
@@ -41,7 +41,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="v1.0.0-build${{ github.run_number }}"
+          TAG="v$(grep -m1 '^version:' pubspec.yaml | sed 's/version: //; s/+/\-build/')"
           cp build/app/outputs/flutter-apk/app-release.apk agrivision.apk
           gh release create "$TAG" agrivision.apk --title "AgriVision $TAG" \
-            --notes "AgriVision release APK (Android). AI results are estimates from a lab-trained model; see the in-app Model and limits page."
+            --notes "AgriVision release APK (Android). Model results are estimates from a lab-trained model; see the in-app Model and limits page."
